@@ -10,6 +10,7 @@ abstract: >-
 type: software
 version: 0.1.0
 date-released: 2026-12-31
+doi: 10.5281/zenodo.25852224
 license: Apache-2.0
 repository-code: "https://github.com/lakshmipriyagopalsamy/universal-language-guard"
 url: "https://github.com/lakshmipriyagopalsamy/universal-language-guard"

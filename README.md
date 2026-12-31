@@ -1,6 +1,7 @@
 # Universal Language Guard
 
 [![skills.sh](https://skills.sh/b/lakshmipriyagopalsamy/universal-language-guard)](https://skills.sh/lakshmipriyagopalsamy/universal-language-guard)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25852224.svg)](https://doi.org/10.5281/zenodo.25852224)
 
 **Write with clarity. Communicate with care.**
 
@@ -226,6 +227,13 @@ communication is more nuanced. I wanted a tool that knows the difference between
 and harmful language, considers the audience, and helps improve a message without changing its intent.
 
 Created by [Lakshmi Priya Gopalsamy](https://lakshmipriyagopalsamy.com/).
+
+## Cite
+
+Gopalsamy, L. P. (2026). *Universal Language Guard* [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.25852224
+
+This DOI covers all versions. Each release also has its own DOI on Zenodo.
 
 ## License
 
