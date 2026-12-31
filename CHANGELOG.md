@@ -1,6 +1,15 @@
 # Changelog
 
-## 0.1.0 (2026-12-31)
+## 1.0.1 (2026-12-31)
+
+Same skill and engine as 1.0.0.
+
+- Version numbers now match in the package, citation file and release. In 1.0.0 they said 0.1.0.
+- Clearer README, and the project DOI: https://doi.org/10.5281/zenodo.25852224.
+- Replaces a release tagged 0.1.0, which was published by mistake after 1.0.0 and has been withdrawn
+  from GitHub.
+
+## 1.0.0 (2026-12-31)
 
 First release.
 

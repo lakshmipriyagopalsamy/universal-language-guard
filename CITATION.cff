@@ -8,7 +8,7 @@ abstract: >-
   that detects changed amounts, dates, links and identifiers. Includes a small benchmark whose texts
   and labels were written by an AI model and have not yet been reviewed by people. English only.
 type: software
-version: 0.1.0
+version: 1.0.1
 date-released: 2026-12-31
 doi: 10.5281/zenodo.25852224
 license: Apache-2.0
