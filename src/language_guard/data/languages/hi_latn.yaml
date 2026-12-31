@@ -1,0 +1,7 @@
+# EXPERIMENTAL: romanised Hindi / Hinglish. Needs review by fluent speakers.
+code: hi_latn
+words:
+  - {terms: [chutiya, chutiye, madarchod, bhenchod, behenchod, bhosdike, gaandu], category: profanity, severity: 4, reason: Strong Hindi profanity.}
+  - {terms: [harami, haraami, kamina, kamine], category: insult, severity: 3, reason: Hindi insult aimed at a person.}
+  - {terms: [bewakoof, bewkoof, gadha], category: insult, severity: 2, reason: Hindi word for a foolish person.}
+  - {terms: [bakwas, bakwaas], category: hostile_tone, severity: 2, reason: Dismissive Hindi word for nonsense.}

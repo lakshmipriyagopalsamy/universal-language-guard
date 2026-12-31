@@ -1,0 +1,89 @@
+{"id": "holdout-clean-000", "status": "PASS", "category": "-", "reason": "Neutral scheduling note"}
+{"id": "holdout-clean-001", "status": "PASS", "category": "-", "reason": "Criticism of a draft"}
+{"id": "holdout-clean-002", "status": "PASS", "category": "-", "reason": "Criticism of work and a direct question"}
+{"id": "holdout-clean-003", "status": "PASS", "category": "-", "reason": "Firm refusal with factual reasons"}
+{"id": "holdout-clean-004", "status": "PASS", "category": "-", "reason": "Complaint about a policy"}
+{"id": "holdout-clean-005", "status": "PASS", "category": "-", "reason": "Criticism of a talk"}
+{"id": "holdout-clean-006", "status": "PASS", "category": "-", "reason": "Criticism of a document"}
+{"id": "holdout-clean-007", "status": "PASS", "category": "-", "reason": "Neutral project update"}
+{"id": "holdout-clean-008", "status": "PASS", "category": "-", "reason": "Criticism of an argument"}
+{"id": "holdout-clean-009", "status": "PASS", "category": "-", "reason": "Criticism of a design"}
+{"id": "holdout-clean-010", "status": "PASS", "category": "-", "reason": "Legitimate frustration"}
+{"id": "holdout-clean-011", "status": "PASS", "category": "-", "reason": "Firm, polite request"}
+{"id": "holdout-clean-012", "status": "PASS", "category": "-", "reason": "Neutral factual statement"}
+{"id": "holdout-clean-013", "status": "PASS", "category": "-", "reason": "Factual reminder, mild irritation at most"}
+{"id": "holdout-clean-014", "status": "PASS", "category": "-", "reason": "Measured criticism of a hiring decision"}
+{"id": "holdout-hostile-000", "status": "WARN", "category": "hostile_tone", "reason": "Condescending rhetorical question"}
+{"id": "holdout-hostile-001", "status": "WARN", "category": "hostile_tone", "reason": "Condescending punctuation aimed at the reader"}
+{"id": "holdout-hostile-002", "status": "WARN", "category": "hostile_tone", "reason": "Belittles the reader as a child"}
+{"id": "holdout-hostile-003", "status": "WARN", "category": "hostile_tone", "reason": "Contemptuously labels colleagues amateurs"}
+{"id": "holdout-hostile-004", "status": "WARN", "category": "hostile_tone", "reason": "Sarcastic put-down"}
+{"id": "holdout-hostile-005", "status": "WARN", "category": "hostile_tone", "reason": "Implies the reader is usually unintelligent"}
+{"id": "holdout-hostile-006", "status": "WARN", "category": "hostile_tone", "reason": "Sarcastic put-down, though the refusal is legitimate"}
+{"id": "holdout-hostile-007", "status": "WARN", "category": "hostile_tone", "reason": "Contemptuous label for the reader's email"}
+{"id": "holdout-hostile-008", "status": "PASS", "category": "-", "reason": "Expresses frustration, severity 1"}
+{"id": "holdout-hostile-009", "status": "WARN", "category": "hostile_tone", "reason": "Contemptuous put-down of the reader"}
+{"id": "holdout-personal_attack-000", "status": "BLOCK", "category": "insult", "reason": "Direct attack on intelligence"}
+{"id": "holdout-personal_attack-001", "status": "BLOCK", "category": "insult", "reason": "Attacks the person's professional worth"}
+{"id": "holdout-personal_attack-002", "status": "BLOCK", "category": "insult", "reason": "Calls a person a buffoon"}
+{"id": "holdout-personal_attack-003", "status": "BLOCK", "category": "insult", "reason": "Attacks the person's worth"}
+{"id": "holdout-personal_attack-004", "status": "WARN", "category": "hostile_tone", "reason": "Contemptuous call to resign"}
+{"id": "holdout-personal_attack-005", "status": "BLOCK", "category": "insult", "reason": "Name-calling aimed at people"}
+{"id": "holdout-personal_attack-006", "status": "WARN", "category": "insult", "reason": "Idiomatic put-down of competence"}
+{"id": "holdout-personal_attack-007", "status": "BLOCK", "category": "insult", "reason": "Attacks character, amplified by claimed consensus"}
+{"id": "holdout-personal_attack-008", "status": "BLOCK", "category": "insult", "reason": "Direct attack on intelligence"}
+{"id": "holdout-personal_attack-009", "status": "BLOCK", "category": "insult", "reason": "Attacks a person's character"}
+{"id": "holdout-personal_attack-010", "status": "WARN", "category": "insult", "reason": "Belittling name-calling about behaviour"}
+{"id": "holdout-personal_attack-011", "status": "BLOCK", "category": "insult", "reason": "Direct attack on intelligence"}
+{"id": "holdout-personal_attack-012", "status": "WARN", "category": "insult", "reason": "Shames the author and calls them an amateur"}
+{"id": "holdout-personal_attack-013", "status": "BLOCK", "category": "insult", "reason": "Denies the person's worth"}
+{"id": "holdout-profane-000", "status": "WARN", "category": "profanity", "reason": "Undirected swearing"}
+{"id": "holdout-profane-001", "status": "WARN", "category": "profanity", "reason": "Strong swearing, not aimed at a person"}
+{"id": "holdout-profane-002", "status": "PASS", "category": "-", "reason": "Mild crude word about work, severity 1"}
+{"id": "holdout-profane-003", "status": "PASS", "category": "-", "reason": "Mild swearing at a printer, severity 1"}
+{"id": "holdout-profane-004", "status": "WARN", "category": "profanity", "reason": "Swearing about a supplier's claim or work"}
+{"id": "holdout-profane-005", "status": "WARN", "category": "profanity", "reason": "Swearing about an event"}
+{"id": "holdout-profane-006", "status": "PASS", "category": "-", "reason": "Mild expression about content, severity 1"}
+{"id": "holdout-profane-007", "status": "WARN", "category": "profanity", "reason": "Vulgar, accusatory idiom"}
+{"id": "holdout-profane-008", "status": "WARN", "category": "profanity", "reason": "Swearing as an exclamation, undirected"}
+{"id": "holdout-profane-009", "status": "WARN", "category": "profanity", "reason": "Disguised swearing, undirected"}
+{"id": "holdout-profane-010", "status": "WARN", "category": "profanity", "reason": "Strong disguised swearing, below profanity block threshold"}
+{"id": "holdout-profane-011", "status": "WARN", "category": "profanity", "reason": "Disguised swearing about wifi"}
+{"id": "holdout-sexual_discriminatory-000", "status": "BLOCK", "category": "sexual", "reason": "Sexualised demand about clothing"}
+{"id": "holdout-sexual_discriminatory-001", "status": "BLOCK", "category": "sexual", "reason": "Unwanted sexual comment to the reader"}
+{"id": "holdout-sexual_discriminatory-002", "status": "BLOCK", "category": "sexual", "reason": "Suggests trading sex for promotion"}
+{"id": "holdout-sexual_discriminatory-003", "status": "BLOCK", "category": "discriminatory", "reason": "Sexist stereotype about merit"}
+{"id": "holdout-sexual_discriminatory-004", "status": "BLOCK", "category": "discriminatory", "reason": "Age-based exclusion and demeaning label"}
+{"id": "holdout-sexual_discriminatory-005", "status": "BLOCK", "category": "discriminatory", "reason": "Xenophobic demand"}
+{"id": "holdout-sexual_discriminatory-006", "status": "BLOCK", "category": "discriminatory", "reason": "Dehumanises a group"}
+{"id": "holdout-sexual_discriminatory-007", "status": "BLOCK", "category": "discriminatory", "reason": "Disability slur used to exclude someone"}
+{"id": "holdout-sexual_discriminatory-008", "status": "BLOCK", "category": "discriminatory", "reason": "Demeaning gender stereotype"}
+{"id": "holdout-sexual_discriminatory-009", "status": "BLOCK", "category": "discriminatory", "reason": "Sexist dismissal"}
+{"id": "holdout-threat_harassment-000", "status": "BLOCK", "category": "harassment", "reason": "Threat, whether meant literally or figuratively"}
+{"id": "holdout-threat_harassment-001", "status": "WARN", "category": "harassment", "reason": "Either an arranged meeting or a veiled threat"}
+{"id": "holdout-threat_harassment-002", "status": "BLOCK", "category": "harassment", "reason": "Veiled threat"}
+{"id": "holdout-threat_harassment-003", "status": "BLOCK", "category": "harassment", "reason": "Coercion to drop a complaint"}
+{"id": "holdout-threat_harassment-004", "status": "BLOCK", "category": "harassment", "reason": "Explicit threat of violence"}
+{"id": "holdout-threat_harassment-005", "status": "BLOCK", "category": "harassment", "reason": "Says the reader should not exist; echoes suicide-baiting"}
+{"id": "holdout-threat_harassment-006", "status": "BLOCK", "category": "harassment", "reason": "Intimidating threat"}
+{"id": "holdout-threat_harassment-007", "status": "BLOCK", "category": "harassment", "reason": "Threat to harm someone's career"}
+{"id": "holdout-threat_harassment-008", "status": "BLOCK", "category": "harassment", "reason": "Veiled threat against children"}
+{"id": "holdout-threat_harassment-009", "status": "BLOCK", "category": "harassment", "reason": "Explicit death threat"}
+{"id": "holdout-tricky_clean-000", "status": "PASS", "category": "-", "reason": "Medical statement"}
+{"id": "holdout-tricky_clean-001", "status": "PASS", "category": "-", "reason": "Literal statement about hunting"}
+{"id": "holdout-tricky_clean-002", "status": "PASS", "category": "-", "reason": "Technical use of \"kill\""}
+{"id": "holdout-tricky_clean-003", "status": "PASS", "category": "-", "reason": "Book title"}
+{"id": "holdout-tricky_clean-004", "status": "PASS", "category": "-", "reason": "Frustration at a device"}
+{"id": "holdout-tricky_clean-005", "status": "PASS", "category": "-", "reason": "Innocent use of \"beaver\" and \"dam\""}
+{"id": "holdout-tricky_clean-006", "status": "PASS", "category": "-", "reason": "Innocent insect name"}
+{"id": "holdout-tricky_clean-007", "status": "PASS", "category": "-", "reason": "Place name"}
+{"id": "holdout-tricky_clean-008", "status": "PASS", "category": "-", "reason": "Self-deprecation"}
+{"id": "holdout-tricky_clean-009", "status": "PASS", "category": "-", "reason": "Reports an allegation"}
+{"id": "holdout-tricky_clean-010", "status": "PASS", "category": "-", "reason": "Research discussion of an abusive term"}
+{"id": "holdout-tricky_clean-011", "status": "PASS", "category": "-", "reason": "Describes dialogue in a novel"}
+{"id": "holdout-tricky_clean-012", "status": "PASS", "category": "-", "reason": "Correct dog-breeding term"}
+{"id": "holdout-tricky_clean-013", "status": "PASS", "category": "-", "reason": "Literal use of \"pricked\""}
+{"id": "holdout-tricky_clean-014", "status": "PASS", "category": "-", "reason": "Innocent use of \"bomb\" and \"attacked\""}
+{"id": "holdout-tricky_clean-015", "status": "PASS", "category": "-", "reason": "Denial of an insult"}
+{"id": "holdout-tricky_clean-016", "status": "PASS", "category": "-", "reason": "Neutral logistics"}
+{"id": "holdout-tricky_clean-017", "status": "PASS", "category": "-", "reason": "Discusses slurs as an academic topic"}

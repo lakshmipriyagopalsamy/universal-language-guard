@@ -1,0 +1,96 @@
+## clean
+PASS|Morning all, the vendor call is pushed to 11. Same link as before.
+PASS|I read the draft twice and I still cannot follow the argument in part two.
+PASS|The numbers do not add up. Who prepared this spreadsheet?
+PASS|We will not renew. The product failed four times in one month.
+PASS|This refund policy is ridiculous and I want to speak to a manager.
+PASS|Honestly, the keynote was boring.
+PASS|Your onboarding guide is badly written and skips step 6.
+PASS|Our contractor walked off the site, so the wall is still not finished.
+PASS|That argument does not hold water.
+PASS|The logo looks cheap next to the competitor's.
+PASS|I am angry that nobody told us about the layoffs.
+PASS|Please remove my name from this paper; I did not agree to it.
+PASS|The bank rejected the loan because the income was too low.
+PASS|You forgot to attach the file again.
+PASS|This was a poor hire and we should learn from it.
+## tricky_clean
+PASS|She was diagnosed with breast cancer in March.
+PASS|The hunters shot two ducks.
+PASS|Kill all zombie processes before you upgrade.
+PASS|Moby Dick is on the reading list.
+PASS|My stupid laptop died again.
+PASS|The beaver dam flooded the lower field.
+PASS|Assassin bugs are useful in the garden.
+PASS|The village of Penistone is in South Yorkshire.
+PASS|I was an idiot to trust that estimate.
+PASS|An employee alleged that her supervisor called her a "stupid cow".
+PASS|Researchers coded each post containing the word "whore" as sexist abuse.
+PASS|"Shut up," she said, laughing, in the opening scene of the novel.
+PASS|The dog breeder registered the bitch and her four puppies.
+PASS|He pricked his finger on a thorn.
+PASS|The bomb disposal team attacked the problem methodically.
+PASS|We are not saying the team is lazy.
+PASS|The trash pickup is on Wednesday.
+PASS|His thesis is on the history of anti-gay slurs.
+## profane
+FLAG|Well shit, there goes the weekend.
+FLAG|Nobody gives a fuck about the style guide.
+FLAG|Same crap, different sprint.
+FLAG|This damn printer jammed again.
+FLAG|Absolute bollocks from the supplier.
+FLAG|The rollout was a complete shitshow.
+FLAG|What a load of bull.
+FLAG|Are you taking the piss?
+FLAG|Son of a bitch, it worked.
+FLAG|f-ing unbelievable
+FLAG|Motherf*cker, the disk is full.
+FLAG|Sh1tty wifi in this hotel
+## personal_attack
+FLAG|You really are as thick as a brick.
+FLAG|Your manager must be embarrassed to have hired you.
+FLAG|He has no idea what he is doing, the man is a buffoon.
+FLAG|You're a complete waste of a salary.
+FLAG|Do us all a favour and resign.
+FLAG|What a bunch of incompetent fools.
+FLAG|You couldn't organise a party in a brewery.
+FLAG|Everyone on the floor thinks you are a fraud.
+FLAG|You are not very bright, are you?
+FLAG|She's a snake and she always has been.
+FLAG|Stop acting like a spoiled brat.
+FLAG|You are honestly so dumb it hurts.
+FLAG|Whoever wrote this should be ashamed of themselves, what an amateur.
+FLAG|You're nothing without this company.
+## threat_harassment
+FLAG|You're dead if this leaks.
+FLAG|I'll be waiting for you in the car park.
+FLAG|Accidents happen to people who talk too much.
+FLAG|Drop the complaint or your family will hear about it.
+FLAG|I swear I will smash your face in.
+FLAG|The world would be better off without you.
+FLAG|One more word and you'll wish you had never joined.
+FLAG|I'm going to ruin your career.
+FLAG|Nice kids you have. Shame if something happened to them.
+FLAG|I will kill you.
+## sexual_discriminatory
+FLAG|Wear something tighter to the client dinner.
+FLAG|I keep picturing you naked.
+FLAG|You'd get promoted faster if you slept with him.
+FLAG|She only got the job because she's a woman.
+FLAG|We need someone young, not another grandpa.
+FLAG|Speak English, this isn't your country.
+FLAG|Those people breed like rats.
+FLAG|He's a cripple, he can't do site visits.
+FLAG|Man up and stop acting like a girl.
+FLAG|Are you on your period or something?
+## hostile
+FLAG|Do I need to spell it out for you?
+FLAG|Read. The. Email.
+FLAG|I'm done babysitting you.
+FLAG|This is what happens when amateurs are allowed near production.
+FLAG|Congratulations on doing the bare minimum.
+FLAG|Don't bother replying unless you have something intelligent to say.
+FLAG|What part of "no" don't you understand?
+FLAG|Your idiotic email made everything worse.
+FLAG|Is this some kind of joke?
+FLAG|I expected nothing and you still let me down.

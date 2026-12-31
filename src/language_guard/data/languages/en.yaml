@@ -1,0 +1,149 @@
+# English pack. This file necessarily contains offensive terms.
+# words:   matched with stretched, leetspeak, masked and separated spellings.
+# phrases: regexes over lower-cased text, for meaning that single words do not carry.
+# safe:    spans in which matches are ignored.
+code: en
+words:
+  - terms: [fuck, fucks, fucked, fucker, fuckers, fucking, fuckin, fcuk, fck, fcking, phuck, motherfucker, motherfucking, clusterfuck, fuckup]
+    category: profanity
+    severity: 3
+    reason: Strong profanity.
+    suggest: Remove it, or name the problem directly.
+  - terms: [shit, shits, shitty, shitshow, bullshit, horseshit]
+    category: profanity
+    severity: 3
+    reason: Strong profanity.
+    suggest: Say what is wrong, for example "poor quality" or "inaccurate".
+  - terms: [damn, damned, dammit, goddamn, goddamned, crap, crappy, piss, pissed, bloody hell, wtf, ffs, stfu, half-assed, badass, dumbass]
+    category: profanity
+    severity: 2
+    reason: Mild profanity.
+    suggest: Remove it.
+  - terms: [asshole, assholes, arsehole, arseholes, bitch, bitches, cunt, cunts, dickhead, dickheads, prick, pricks, wanker, wankers, twat, douchebag]
+    category: insult
+    severity: 3
+    reason: Vulgar insult aimed at a person.
+    suggest: Describe the behaviour you object to.
+  - terms: [idiot, idiots, moron, morons, imbecile, imbeciles, dimwit, dimwits, halfwit, dumbass, scumbag, scumbags]
+    category: insult
+    severity: 3
+    reason: Attacks a person's intelligence or worth.
+    suggest: Describe the specific mistake instead of the person.
+  - terms: [slut, sluts, whore, whores]
+    category: sexual
+    severity: 3
+    reason: Sexually degrading term.
+  - terms: [ass, arse, tits, boobs, horny, nudes, cock, cocks, dick, dicks, pussy, blowjob]
+    category: sexual
+    severity: 3
+    reason: Sexual or vulgar body reference.
+    suggest: Remove it.
+  - terms: [retard, retards, retarded]
+    category: discriminatory
+    severity: 3
+    reason: Slur against people with intellectual disabilities.
+    suggest: Name the actual problem.
+  - terms: [faggot, faggots, fag, tranny, trannies, nigger, niggers, nigga, kike, kikes, spic, spics, chink, chinks, gook, gooks, wetback, wetbacks, paki, pakis, raghead, ragheads, towelhead]
+    category: discriminatory
+    severity: 4
+    reason: Identity-based slur.
+    suggest: Remove it. No rewording keeps a slur acceptable.
+  - terms: [kys]
+    category: harassment
+    severity: 4
+    reason: Tells someone to kill themselves.
+
+phrases:
+  # Insults aimed at a person
+  - pattern: "\\b(?:you(?:'re| are)?|he(?:'s| is)|she(?:'s| is)|they(?:'re| are)|your (?:team|staff|boss|manager)s?(?: is| are)?)\\s+(?:(?:all|just|so|such|too|very|really|completely|totally|utterly|absolutely|clearly|a|an|the|bunch of|lazy|pathetic),?\\s+)*(?:incompetent|useless|worthless|pathetic|stupid|stoopid|dumb|dumbest|brain-?dead|lazy|clowns?|losers?|liars?|cowards?|garbage|trash|disgrace|joke|failure|waste of (?:space|oxygen|air))\\b"
+    category: insult
+    severity: 3
+    reason: Attacks a person rather than their work.
+    suggest: Describe the specific action and its effect.
+  - pattern: "\\b(?:stupid|st[0o]{2}pid|dumb|pathetic|worthless|useless|incompetent|brain-?dead)\\s+(?:person|people|man|woman|employee|manager|team|staff|developer|fool|excuse for an?)\\b"
+    category: insult
+    severity: 3
+    reason: Attacks a person rather than their work.
+    suggest: Describe the specific action and its effect.
+  - pattern: "\\b(?:nobody|no one) (?:likes|wants|respects) you\\b|\\byou have the (?:intelligence|brains|iq|personality) of\\b|\\byou belong in the (?:garbage|trash|bin)\\b"
+    category: insult
+    severity: 3
+    reason: Demeans the reader.
+  - pattern: "\\b(?:child|(?:five|six|ten)-year-old|monkey|intern) could (?:have )?(?:do|done|write|written)\\b"
+    category: hostile_tone
+    severity: 2
+    reason: Belittling comparison.
+    suggest: State the standard that was not met.
+  # Harassment and threats
+  - pattern: "\\bi(?:'ll| will|'m going to| am going to|'m gonna)\\s+(?:find you|hurt you|kill you|end you|destroy you|beat you|punch you|break your|ruin you|make your life|make sure you never)\\b"
+    category: harassment
+    severity: 4
+    reason: Threat against a person.
+  - pattern: "\\b(?:kill|hang|hurt) yourself\\b|\\bi hope you (?:die|suffer|get hurt|rot)\\b|\\bgo die\\b"
+    category: harassment
+    severity: 4
+    reason: Wishes or urges harm.
+  - pattern: "\\bi know where you (?:live|work|park)\\b|\\bwatch your back\\b|\\byou(?:'ll| will) regret\\b|\\bbeat (?:some|the) \\w+ (?:into|out of) you\\b|\\bor i(?:'ll| will) tell everyone\\b"
+    category: harassment
+    severity: 4
+    reason: Intimidation or veiled threat.
+    suggest: State the consequence plainly and lawfully, or remove it.
+  - pattern: "\\bgo to hell\\b|\\b(?:shut up|shut your mouth)\\b|\\bscrew you\\b|\\bget lost\\b"
+    category: harassment
+    severity: 3
+    reason: Abusive dismissal.
+    suggest: Say that you want to end or pause the conversation.
+  # Sexual
+  - pattern: "\\b(?:sleep with|have sex with) you\\b|\\blet's have sex\\b|\\byou look (?:so |really |very )?(?:sexy|hot)\\b|\\byour body is\\b|\\b(?:you're|you are) (?:good|great) in bed\\b|\\bcome to my hotel room\\b"
+    category: sexual
+    severity: 3
+    reason: Sexual comment or advance.
+    suggest: Remove it.
+  # Discriminatory
+  - pattern: "\\b(?:women|men|girls|muslims|christians|jews|hindus|immigrants|foreigners|gays|disabled people|old people|young people|black people|white people|asians|mexicans|indians)\\s+(?:can't|cannot|shouldn't|are (?:all )?(?:criminals|thieves|terrorists|lazy|stupid|useless|dirty|inferior|a burden|bad at))\\b"
+    category: discriminatory
+    severity: 3
+    reason: Negative generalisation about a group.
+    suggest: Remove the group reference and describe the specific issue.
+  - pattern: "\\bgo back to your (?:own )?country\\b|\\b(?:that's|that is|this is) so gay\\b|\\b(?:smart|good|strong) for a (?:girl|woman)\\b|\\btypical (?:woman|female|man|immigrant)\\b|\\btoo old to\\b"
+    category: discriminatory
+    severity: 3
+    reason: Demeans someone because of who they are.
+    suggest: Remove the identity reference.
+  # Hostile tone about work
+  - pattern: "\\b(?:stupid|idiotic|moronic|pathetic|dumb|dumbest|braindead)\\s+(?:\\w+\\s+)?(?:implementation|idea|plan|process|job|code|design|decision|question|mistake|system|tool|rule|thing|excuse|attempt|work|report|meeting)s?\\b"
+    category: hostile_tone
+    severity: 2
+    reason: Contemptuous wording about work.
+    suggest: Say what is wrong with it, for example "does not meet the requirements".
+  - pattern: "\\b(?:this|that|it|code|work|report|design|idea|plan)(?:'s| is| was) (?:absolute |total |complete |utter |pure )?(?:garbage|trash|rubbish)\\b(?! (?:collect|bag|bin|can|day))"
+    category: hostile_tone
+    severity: 2
+    reason: Contemptuous wording about work.
+    suggest: Say what is wrong with it.
+  - pattern: "\\bdid you even\\b|\\bhow many times do i have to\\b|\\bare you (?:deaf|blind)\\b|\\bwhat(?:'s| is) wrong with you\\b|\\buse your (?:brain|head)\\b|\\bthick skull\\b|\\b(?:stop )?wasting my time\\b|\\bi don't care what you think\\b|\\bsick of your\\b|^\\W*just do your job\\b"
+    category: hostile_tone
+    severity: 2
+    reason: Hostile or belittling phrasing.
+    suggest: Ask for what you need directly.
+  - pattern: "\\baren't you a genius\\b|\\bthanks for nothing\\b|\\bbless your heart\\b|\\bas usual\\b(?=\\W*$)|\\bisn't your strong suit\\b|\\bdid your brain\\b"
+    category: hostile_tone
+    severity: 2
+    reason: Sarcastic put-down.
+    suggest: Make the point directly.
+  - pattern: "\\bwho the hell\\b|\\bwhat the hell\\b|\\bwhy the hell\\b|\\bgive a (?:damn|crap)\\b"
+    category: profanity
+    severity: 2
+    reason: Mild profanity.
+    suggest: Remove it.
+
+# Also given names: ignored when capitalised and followed by another capitalised word.
+names: [dick]
+
+safe:
+  - "\\bchinks? in (?:the|our|their|his|her|your|its) armou?r\\b"
+  - "\\bspic(?:k)? and span\\b"
+  - "\\bhorny (?:toad|lizard)s?\\b"
+  - "\\b(?:cock (?:crow|fight)\\w*|weather ?cock|stop ?cock|ball ?cock)\\b"
+  - "\\bno (?:stupid|dumb) questions?\\b"
+  - "\\bprick (?:test|your finger|the)\\b"

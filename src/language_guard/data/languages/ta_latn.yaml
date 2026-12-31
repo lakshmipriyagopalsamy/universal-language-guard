@@ -1,0 +1,5 @@
+# EXPERIMENTAL: romanised Tamil / Tanglish. Needs review by fluent speakers.
+code: ta_latn
+words:
+  - {terms: [thevdiya, thevidiya, punda, pundai], category: profanity, severity: 4, reason: Strong Tamil profanity.}
+  - {terms: [muttal, muttaal, loosu], category: insult, severity: 2, reason: Tamil word for a foolish or crazy person.}

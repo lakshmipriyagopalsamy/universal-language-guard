@@ -1,0 +1,10 @@
+name: customer_support
+description: Replies sent to customers.
+warn_at: 1
+block_at: 3
+categories:
+  insult: {block_at: 2}
+  harassment: {block_at: 2}
+  sexual: {block_at: 2}
+  discriminatory: {block_at: 2}
+quoted: WARN

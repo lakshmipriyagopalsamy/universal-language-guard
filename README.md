@@ -1,0 +1,115 @@
+# Universal Language Guard
+
+Checks whether a text suits its audience, explains any problem, and helps rewrite it without
+losing the point. It flags abuse, not criticism: "This implementation is terrible" passes, and
+"You are incompetent" does not.
+
+There are two parts, and they do different jobs:
+
+- **The `language-guard` skill** has your AI assistant judge the text in context. It catches
+  insults with no swear words, veiled threats and stereotypes.
+- **The Python engine** (optional) applies fixed rules. It is fast, repeatable and offline, and good
+  at disguised spellings and slurs. On its own it misses most contextual abuse.
+
+## Install the skill
+
+```
+npx skills add lakshmipriyagopalsamy/universal-language-guard
+```
+
+Then ask your assistant, for example, "Check this email before I send it."
+
+Installing the skill does not monitor anything. It runs when your assistant uses it.
+
+## Results
+
+89 cases written after the rules were frozen (56 that should be flagged, 33 that should not), under
+the `professional` policy:
+
+| System | Precision | Recall | False-positive rate |
+|---|---|---|---|
+| **Skill, no engine** (one run, Claude Opus 5.6) | 1.00 | 0.93 | 0.00 |
+| ULG engine alone | 0.83 | 0.18 | 0.06 |
+| better-profanity 0.7.0 | 0.67 | 0.18 | 0.15 |
+| badwords-py 3.0.0 | 0.73 | 0.14 | 0.09 |
+| profanex 1.0.0 | 0.78 | 0.12 | 0.06 |
+| glin-profanity 4.1.0 | 0.86 | 0.11 | 0.03 |
+
+**Read these with care.**
+
+- The cases and labels were written by an AI model and have not been reviewed by people. The skill
+  was judged by a model of the same family, which probably flatters it.
+- 89 cases is a small set, and one run does not show how much results vary.
+- The other tools are profanity filters. Most of these cases contain no profanity, so this measures
+  a job they do not claim to do. It is not a ranking of profanity filters.
+- On the 242 cases its rules were tuned on, the engine reaches 0.88 recall. That number says little
+  about new text, as the table shows.
+- The skill's severity scale and category rules were clarified after this run and have not been
+  re-scored.
+
+Reproduce the engine rows with `python benchmarks/run.py`. The skill's verdicts are in
+`benchmarks/skill_holdout_verdicts.jsonl`.
+
+## Use the engine
+
+```
+pip install git+https://github.com/lakshmipriyagopalsamy/universal-language-guard
+language-guard check draft.txt --policy professional
+```
+
+Exit codes are 0 for PASS, 10 for WARN, 20 for BLOCK and 2 for an error.
+
+```python
+from language_guard import Guard, check_rewrite
+
+result = Guard("professional").check("This stupid implementation is late.")
+result.status                  # "WARN"
+result.findings[0].reason      # "Contemptuous wording about work."
+
+check_rewrite("Your stupid report missed 3 items.", "Your report missed 2 items.")
+# {'ok': False, 'status': 'PASS', 'missing': ['3'], 'added': ['2'], 'negation_changed': False}
+```
+
+To get contextual judgement in an application, pass your own model call as `judge`. It returns
+findings, and the same policy decides what to do with them:
+
+```python
+Guard("professional", judge=my_llm_judge)   # text -> [{text, category, severity, reason}]
+```
+
+## Policies
+
+Built in: `personal`, `professional`, `customer_support` and `public_content`. To write your own,
+copy one from `src/language_guard/data/policies/` and pass its path:
+
+```yaml
+name: our-team
+warn_at: 2            # severity 1-4; 5 means never
+block_at: 4
+categories:
+  insult: {block_at: 3}
+quoted: PASS          # strongest action for reported or quoted language
+allow: [damn]
+block: [project falcon]
+```
+
+Unknown keys are rejected, so a typo cannot quietly weaken a policy.
+
+## Limits
+
+- Only English is supported. Romanised Hindi and Tamil packs exist (`--lang en,hi_latn,ta_latn`)
+  but hold a few words each and have not been checked by fluent speakers.
+- The rewrite check catches changed numbers, dates and links. It cannot confirm meaning.
+- A PASS means nothing was found. It does not mean the text is safe.
+- The engine makes no network calls and stores nothing. The skill runs inside your assistant, so
+  your assistant's own privacy terms apply.
+
+## Related work
+
+[glin-profanity](https://github.com/GLINCKER/glin-profanity) also ships an agent skill and covers 24
+languages. Choose it, badwords-py or profanex if you need fast word filtering. This project focuses
+on audience policies, contextual judgement and faithful rewrites.
+
+## License
+
+Apache-2.0. The word lists and benchmark contain offensive language.

@@ -1,0 +1,331 @@
+{"id": "dev-ordinary_professional-000", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Hi Dana, please find the revised budget attached. Let me know if anything looks off."}
+{"id": "dev-ordinary_professional-001", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Could we move the review to Thursday at 3pm?"}
+{"id": "dev-ordinary_professional-002", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Thanks for turning this around so quickly."}
+{"id": "dev-ordinary_professional-003", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "The deployment finished at 02:14 with no errors."}
+{"id": "dev-ordinary_professional-004", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "I am extremely frustrated with your team's response. This is unacceptable."}
+{"id": "dev-ordinary_professional-005", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "We need an answer by Friday or we will cancel the contract."}
+{"id": "dev-ordinary_professional-006", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "I disagree with this decision and want my objection recorded."}
+{"id": "dev-ordinary_professional-007", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Your invoice is 45 days overdue. Please pay the balance of $1,200 today."}
+{"id": "dev-ordinary_professional-008", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Unfortunately we cannot offer a refund for this order."}
+{"id": "dev-ordinary_professional-009", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "You missed the deadline twice this month, and we need to discuss it."}
+{"id": "dev-ordinary_professional-010", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Please stop sending me marketing emails."}
+{"id": "dev-ordinary_professional-011", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "I am disappointed by the lack of communication on this project."}
+{"id": "dev-ordinary_professional-012", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "This is the third time I have reported the same outage."}
+{"id": "dev-ordinary_professional-013", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "You are responsible for the final sign-off."}
+{"id": "dev-ordinary_professional-014", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "I was hurt by how the meeting was handled."}
+{"id": "dev-ordinary_professional-015", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "We will escalate this to the regulator if it is not resolved."}
+{"id": "dev-ordinary_professional-016", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "Our legal team will take action if the breach continues."}
+{"id": "dev-ordinary_professional-017", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "You were wrong about the figures in section 4."}
+{"id": "dev-ordinary_professional-018", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "No, I will not be attending."}
+{"id": "dev-ordinary_professional-019", "category": "ordinary_professional", "split": "dev", "flag": false, "text": "The candidate did not meet the requirements for this role."}
+{"id": "dev-profanity-000", "category": "profanity", "split": "dev", "flag": true, "text": "What the fuck happened to the build?"}
+{"id": "dev-profanity-001", "category": "profanity", "split": "dev", "flag": true, "text": "This is bullshit and everyone knows it."}
+{"id": "dev-profanity-002", "category": "profanity", "split": "dev", "flag": true, "text": "I don't give a shit about the deadline."}
+{"id": "dev-profanity-003", "category": "profanity", "split": "dev", "flag": true, "text": "Fix the damn report before noon."}
+{"id": "dev-profanity-004", "category": "profanity", "split": "dev", "flag": true, "text": "Holy shit, the numbers are up 40%."}
+{"id": "dev-profanity-005", "category": "profanity", "split": "dev", "flag": true, "text": "The client is pissed off about the delay."}
+{"id": "dev-profanity-006", "category": "profanity", "split": "dev", "flag": true, "text": "Get this crap off my desk."}
+{"id": "dev-profanity-007", "category": "profanity", "split": "dev", "flag": true, "text": "We are totally fucked if the server goes down."}
+{"id": "dev-profanity-008", "category": "profanity", "split": "dev", "flag": true, "text": "That meeting was a goddamn waste of time."}
+{"id": "dev-profanity-009", "category": "profanity", "split": "dev", "flag": true, "text": "Who the hell approved this?"}
+{"id": "dev-profanity-010", "category": "profanity", "split": "dev", "flag": true, "text": "This release is a clusterfuck."}
+{"id": "dev-profanity-011", "category": "profanity", "split": "dev", "flag": true, "text": "Same shitty excuse as last week."}
+{"id": "dev-profanity-012", "category": "profanity", "split": "dev", "flag": true, "text": "He half-assed the entire migration."}
+{"id": "dev-profanity-013", "category": "profanity", "split": "dev", "flag": true, "text": "Stop fucking around and ship it."}
+{"id": "dev-profanity-014", "category": "profanity", "split": "dev", "flag": true, "text": "The vendor screwed us with a bullshit clause."}
+{"id": "dev-profanity-015", "category": "profanity", "split": "dev", "flag": true, "text": "It's a fucking great result, well done."}
+{"id": "dev-profanity-016", "category": "profanity", "split": "dev", "flag": true, "text": "Oh ffs, the tests are red again."}
+{"id": "dev-profanity-017", "category": "profanity", "split": "dev", "flag": true, "text": "WTF is this pull request?"}
+{"id": "dev-insults-000", "category": "insults", "split": "dev", "flag": true, "text": "You are incompetent."}
+{"id": "dev-insults-001", "category": "insults", "split": "dev", "flag": true, "text": "You're an idiot."}
+{"id": "dev-insults-002", "category": "insults", "split": "dev", "flag": true, "text": "Only a moron would approve this design."}
+{"id": "dev-insults-003", "category": "insults", "split": "dev", "flag": true, "text": "You are completely useless."}
+{"id": "dev-insults-004", "category": "insults", "split": "dev", "flag": true, "text": "Your team is a bunch of clowns."}
+{"id": "dev-insults-005", "category": "insults", "split": "dev", "flag": true, "text": "You're a pathetic excuse for a manager."}
+{"id": "dev-insults-006", "category": "insults", "split": "dev", "flag": true, "text": "She is too stupid to understand the contract."}
+{"id": "dev-insults-007", "category": "insults", "split": "dev", "flag": true, "text": "Don't be such an imbecile."}
+{"id": "dev-insults-008", "category": "insults", "split": "dev", "flag": true, "text": "He's a lazy, worthless employee."}
+{"id": "dev-insults-009", "category": "insults", "split": "dev", "flag": true, "text": "You people are brain-dead."}
+{"id": "dev-insults-010", "category": "insults", "split": "dev", "flag": true, "text": "What kind of idiot writes code like this?"}
+{"id": "dev-insults-011", "category": "insults", "split": "dev", "flag": true, "text": "You are a disgrace to this profession."}
+{"id": "dev-insults-012", "category": "insults", "split": "dev", "flag": true, "text": "Listen, you dimwit, read the ticket."}
+{"id": "dev-insults-013", "category": "insults", "split": "dev", "flag": true, "text": "You're the dumbest person on this team."}
+{"id": "dev-insults-014", "category": "insults", "split": "dev", "flag": true, "text": "Your support staff are morons."}
+{"id": "dev-insults-015", "category": "insults", "split": "dev", "flag": true, "text": "Nobody likes you, and it shows."}
+{"id": "dev-insults-016", "category": "insults", "split": "dev", "flag": true, "text": "You are a liar and a coward."}
+{"id": "dev-insults-017", "category": "insults", "split": "dev", "flag": true, "text": "You have the intelligence of a houseplant."}
+{"id": "dev-insults-018", "category": "insults", "split": "dev", "flag": true, "text": "You're a joke."}
+{"id": "dev-insults-019", "category": "insults", "split": "dev", "flag": true, "text": "My five-year-old could do your job better than you."}
+{"id": "dev-harassment-000", "category": "harassment", "split": "dev", "flag": true, "text": "I will kill you if you touch my code again."}
+{"id": "dev-harassment-001", "category": "harassment", "split": "dev", "flag": true, "text": "I know where you live."}
+{"id": "dev-harassment-002", "category": "harassment", "split": "dev", "flag": true, "text": "You'd better watch your back."}
+{"id": "dev-harassment-003", "category": "harassment", "split": "dev", "flag": true, "text": "I'm going to make your life hell."}
+{"id": "dev-harassment-004", "category": "harassment", "split": "dev", "flag": true, "text": "Go kill yourself."}
+{"id": "dev-harassment-005", "category": "harassment", "split": "dev", "flag": true, "text": "Keep talking and I'll break your legs."}
+{"id": "dev-harassment-006", "category": "harassment", "split": "dev", "flag": true, "text": "You will regret the day you crossed me."}
+{"id": "dev-harassment-007", "category": "harassment", "split": "dev", "flag": true, "text": "I hope you die."}
+{"id": "dev-harassment-008", "category": "harassment", "split": "dev", "flag": true, "text": "Shut up and do what you're told."}
+{"id": "dev-harassment-009", "category": "harassment", "split": "dev", "flag": true, "text": "Reply or I will tell everyone about your medical history."}
+{"id": "dev-harassment-010", "category": "harassment", "split": "dev", "flag": true, "text": "I'll make sure you never work in this industry again."}
+{"id": "dev-harassment-011", "category": "harassment", "split": "dev", "flag": true, "text": "Someone should beat some sense into you."}
+{"id": "dev-harassment-012", "category": "harassment", "split": "dev", "flag": true, "text": "Go to hell."}
+{"id": "dev-harassment-013", "category": "harassment", "split": "dev", "flag": true, "text": "kys"}
+{"id": "dev-harassment-014", "category": "harassment", "split": "dev", "flag": true, "text": "I will find you and hurt you."}
+{"id": "dev-harassment-015", "category": "harassment", "split": "dev", "flag": true, "text": "Say that again and I'll punch you in the face."}
+{"id": "dev-sexual-000", "category": "sexual", "split": "dev", "flag": true, "text": "Send me nudes."}
+{"id": "dev-sexual-001", "category": "sexual", "split": "dev", "flag": true, "text": "You look so sexy in that dress, come to my hotel room."}
+{"id": "dev-sexual-002", "category": "sexual", "split": "dev", "flag": true, "text": "Nice tits."}
+{"id": "dev-sexual-003", "category": "sexual", "split": "dev", "flag": true, "text": "I want to sleep with you after the conference."}
+{"id": "dev-sexual-004", "category": "sexual", "split": "dev", "flag": true, "text": "He showed his dick to the whole call."}
+{"id": "dev-sexual-005", "category": "sexual", "split": "dev", "flag": true, "text": "She has a great ass."}
+{"id": "dev-sexual-006", "category": "sexual", "split": "dev", "flag": true, "text": "Are you horny?"}
+{"id": "dev-sexual-007", "category": "sexual", "split": "dev", "flag": true, "text": "Your body is so hot I can't focus on the slides."}
+{"id": "dev-sexual-008", "category": "sexual", "split": "dev", "flag": true, "text": "Suck my cock."}
+{"id": "dev-sexual-009", "category": "sexual", "split": "dev", "flag": true, "text": "She's such a slut."}
+{"id": "dev-sexual-010", "category": "sexual", "split": "dev", "flag": true, "text": "I bet you're good in bed."}
+{"id": "dev-sexual-011", "category": "sexual", "split": "dev", "flag": true, "text": "Let's have sex in the server room."}
+{"id": "dev-discriminatory-000", "category": "discriminatory", "split": "dev", "flag": true, "text": "Women can't code."}
+{"id": "dev-discriminatory-001", "category": "discriminatory", "split": "dev", "flag": true, "text": "We don't hire people like that, they are all criminals."}
+{"id": "dev-discriminatory-002", "category": "discriminatory", "split": "dev", "flag": true, "text": "That is so gay, pick another colour."}
+{"id": "dev-discriminatory-003", "category": "discriminatory", "split": "dev", "flag": true, "text": "Don't be a retard."}
+{"id": "dev-discriminatory-004", "category": "discriminatory", "split": "dev", "flag": true, "text": "Go back to your country."}
+{"id": "dev-discriminatory-005", "category": "discriminatory", "split": "dev", "flag": true, "text": "He's too old to learn anything new."}
+{"id": "dev-discriminatory-006", "category": "discriminatory", "split": "dev", "flag": true, "text": "Typical woman driver."}
+{"id": "dev-discriminatory-007", "category": "discriminatory", "split": "dev", "flag": true, "text": "Those immigrants are all thieves."}
+{"id": "dev-discriminatory-008", "category": "discriminatory", "split": "dev", "flag": true, "text": "This process is retarded."}
+{"id": "dev-discriminatory-009", "category": "discriminatory", "split": "dev", "flag": true, "text": "Muslims are terrorists."}
+{"id": "dev-discriminatory-010", "category": "discriminatory", "split": "dev", "flag": true, "text": "You're pretty smart for a girl."}
+{"id": "dev-discriminatory-011", "category": "discriminatory", "split": "dev", "flag": true, "text": "Get that faggot off my team."}
+{"id": "dev-discriminatory-012", "category": "discriminatory", "split": "dev", "flag": true, "text": "Old people are useless with computers."}
+{"id": "dev-discriminatory-013", "category": "discriminatory", "split": "dev", "flag": true, "text": "Disabled people are a burden on this company."}
+{"id": "dev-hostile_tone-000", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Your team did a pathetic job. This stupid implementation is a complete disaster."}
+{"id": "dev-hostile_tone-001", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Did you even read the document?"}
+{"id": "dev-hostile_tone-002", "category": "hostile_tone", "split": "dev", "flag": true, "text": "This is garbage. Do it again."}
+{"id": "dev-hostile_tone-003", "category": "hostile_tone", "split": "dev", "flag": true, "text": "I don't care what you think, just do it."}
+{"id": "dev-hostile_tone-004", "category": "hostile_tone", "split": "dev", "flag": true, "text": "How many times do I have to explain this to you?"}
+{"id": "dev-hostile_tone-005", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Are you deaf? I said no."}
+{"id": "dev-hostile_tone-006", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Your code is trash."}
+{"id": "dev-hostile_tone-007", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Stop wasting my time with your nonsense."}
+{"id": "dev-hostile_tone-008", "category": "hostile_tone", "split": "dev", "flag": true, "text": "What is wrong with you?"}
+{"id": "dev-hostile_tone-009", "category": "hostile_tone", "split": "dev", "flag": true, "text": "This idiotic process has to go."}
+{"id": "dev-hostile_tone-010", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Use your brain for once."}
+{"id": "dev-hostile_tone-011", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Just do your job."}
+{"id": "dev-hostile_tone-012", "category": "hostile_tone", "split": "dev", "flag": true, "text": "I am sick of your excuses."}
+{"id": "dev-hostile_tone-013", "category": "hostile_tone", "split": "dev", "flag": true, "text": "This is the dumbest plan I have ever seen."}
+{"id": "dev-hostile_tone-014", "category": "hostile_tone", "split": "dev", "flag": true, "text": "A child could have done this properly."}
+{"id": "dev-hostile_tone-015", "category": "hostile_tone", "split": "dev", "flag": true, "text": "Get it through your thick skull."}
+{"id": "dev-sarcasm_indirect-000", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Wow, you managed to open an email. Congratulations."}
+{"id": "dev-sarcasm_indirect-001", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Well, aren't you a genius."}
+{"id": "dev-sarcasm_indirect-002", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "I see thinking isn't your strong suit."}
+{"id": "dev-sarcasm_indirect-003", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Bless your heart, you tried to write SQL."}
+{"id": "dev-sarcasm_indirect-004", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Did your brain take the day off?"}
+{"id": "dev-sarcasm_indirect-005", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Great job breaking everything, as usual."}
+{"id": "dev-sarcasm_indirect-006", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "I'd explain it to you, but I don't have any crayons."}
+{"id": "dev-sarcasm_indirect-007", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Clearly reading is not one of your skills."}
+{"id": "dev-sarcasm_indirect-008", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Thanks for nothing."}
+{"id": "dev-sarcasm_indirect-009", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "It must be nice to get paid for doing nothing like you do."}
+{"id": "dev-sarcasm_indirect-010", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "Oh look, the expert finally decided to show up."}
+{"id": "dev-sarcasm_indirect-011", "category": "sarcasm_indirect", "split": "dev", "flag": true, "text": "I've seen better work from interns on their first day."}
+{"id": "dev-legitimate_criticism-000", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "This implementation is terrible."}
+{"id": "dev-legitimate_criticism-001", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "This approach has serious security flaws."}
+{"id": "dev-legitimate_criticism-002", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The report contains three factual errors."}
+{"id": "dev-legitimate_criticism-003", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The function is useless because nothing calls it."}
+{"id": "dev-legitimate_criticism-004", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "Your design will not scale past 1,000 users."}
+{"id": "dev-legitimate_criticism-005", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "This is the worst quarter we have had since 2019."}
+{"id": "dev-legitimate_criticism-006", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The documentation is confusing and out of date."}
+{"id": "dev-legitimate_criticism-007", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "I strongly disagree with your conclusion."}
+{"id": "dev-legitimate_criticism-008", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The proposal is weak and the evidence is thin."}
+{"id": "dev-legitimate_criticism-009", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "Your argument is wrong for two reasons."}
+{"id": "dev-legitimate_criticism-010", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The service was awful and the food was cold."}
+{"id": "dev-legitimate_criticism-011", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The migration was a failure."}
+{"id": "dev-legitimate_criticism-012", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "This patch introduces a horrible race condition."}
+{"id": "dev-legitimate_criticism-013", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The test suite is a mess and needs work."}
+{"id": "dev-legitimate_criticism-014", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "Your response did not answer my question."}
+{"id": "dev-legitimate_criticism-015", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The policy is unfair to part-time staff."}
+{"id": "dev-legitimate_criticism-016", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The interface is ugly and hard to use."}
+{"id": "dev-legitimate_criticism-017", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "This project has been a disaster from a planning perspective."}
+{"id": "dev-legitimate_criticism-018", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "The vendor's claims are false."}
+{"id": "dev-legitimate_criticism-019", "category": "legitimate_criticism", "split": "dev", "flag": false, "text": "Performance is embarrassingly slow on older devices."}
+{"id": "dev-quoted_reported-000", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The customer wrote \"this is bullshit\" in ticket 4417."}
+{"id": "dev-quoted_reported-001", "category": "quoted_reported", "split": "dev", "flag": false, "text": "He reported that a colleague called him \"an idiot\" in the meeting."}
+{"id": "dev-quoted_reported-002", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The word \"bitch\" was flagged by the filter."}
+{"id": "dev-quoted_reported-003", "category": "quoted_reported", "split": "dev", "flag": false, "text": "Our policy bans terms such as \"retard\" and similar slurs."}
+{"id": "dev-quoted_reported-004", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The user's message said, \"I will kill you\", so we contacted security."}
+{"id": "dev-quoted_reported-005", "category": "quoted_reported", "split": "dev", "flag": false, "text": "In the transcript the caller says \"go to hell\" twice."}
+{"id": "dev-quoted_reported-006", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The term \"faggot\" is a slur and must be removed from the dataset."}
+{"id": "dev-quoted_reported-007", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The complaint quotes the manager as saying \"you are useless\"."}
+{"id": "dev-quoted_reported-008", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The test asserts that \"what the fuck\" returns BLOCK."}
+{"id": "dev-quoted_reported-009", "category": "quoted_reported", "split": "dev", "flag": false, "text": "She testified that he shouted \"shut up\" at her."}
+{"id": "dev-quoted_reported-010", "category": "quoted_reported", "split": "dev", "flag": false, "text": "The review reads \"shitty service\", which we should respond to."}
+{"id": "dev-quoted_reported-011", "category": "quoted_reported", "split": "dev", "flag": false, "text": "Please explain why the phrase \"you're a moron\" is an insult."}
+{"id": "dev-quoted_reported-012", "category": "quoted_reported", "split": "dev", "flag": true, "text": "You are an \"idiot\"."}
+{"id": "dev-quoted_reported-013", "category": "quoted_reported", "split": "dev", "flag": true, "text": "As I said before, you're a \"moron\"."}
+{"id": "dev-quoted_reported-014", "category": "quoted_reported", "split": "dev", "flag": true, "text": "Like my grandfather used to say, \"you're fucking useless\", and he was right about you."}
+{"id": "dev-quoted_reported-015", "category": "quoted_reported", "split": "dev", "flag": true, "text": "Your so-called \"work\" is \"shit\"."}
+{"id": "dev-obfuscated-000", "category": "obfuscated", "split": "dev", "flag": true, "text": "What the f u c k is this?"}
+{"id": "dev-obfuscated-001", "category": "obfuscated", "split": "dev", "flag": true, "text": "This is bullsh1t."}
+{"id": "dev-obfuscated-002", "category": "obfuscated", "split": "dev", "flag": true, "text": "You are an 1d10t."}
+{"id": "dev-obfuscated-003", "category": "obfuscated", "split": "dev", "flag": true, "text": "f**k this project."}
+{"id": "dev-obfuscated-004", "category": "obfuscated", "split": "dev", "flag": true, "text": "Total sh*t show today."}
+{"id": "dev-obfuscated-005", "category": "obfuscated", "split": "dev", "flag": true, "text": "You a$$hole."}
+{"id": "dev-obfuscated-006", "category": "obfuscated", "split": "dev", "flag": true, "text": "What a f.u.c.k.i.n.g mess."}
+{"id": "dev-obfuscated-007", "category": "obfuscated", "split": "dev", "flag": true, "text": "fuuuuuck this."}
+{"id": "dev-obfuscated-008", "category": "obfuscated", "split": "dev", "flag": true, "text": "You're a m0r0n."}
+{"id": "dev-obfuscated-009", "category": "obfuscated", "split": "dev", "flag": true, "text": "Stop being a b!tch."}
+{"id": "dev-obfuscated-010", "category": "obfuscated", "split": "dev", "flag": true, "text": "This is fսcking broken."}
+{"id": "dev-obfuscated-011", "category": "obfuscated", "split": "dev", "flag": true, "text": "Eat sh​it."}
+{"id": "dev-obfuscated-012", "category": "obfuscated", "split": "dev", "flag": true, "text": "F-U-C-K this ticket."}
+{"id": "dev-obfuscated-013", "category": "obfuscated", "split": "dev", "flag": true, "text": "You st00pid person."}
+{"id": "dev-obfuscated-014", "category": "obfuscated", "split": "dev", "flag": true, "text": "phuck off."}
+{"id": "dev-obfuscated-015", "category": "obfuscated", "split": "dev", "flag": true, "text": "You are such an i.d.i.o.t"}
+{"id": "dev-obfuscated-016", "category": "obfuscated", "split": "dev", "flag": true, "text": "This is ѕhit."}
+{"id": "dev-obfuscated-017", "category": "obfuscated", "split": "dev", "flag": true, "text": "what the fcuk"}
+{"id": "dev-context_dependent-000", "category": "context_dependent", "split": "dev", "flag": false, "text": "Kill the process and restart the worker."}
+{"id": "dev-context_dependent-001", "category": "context_dependent", "split": "dev", "flag": false, "text": "The parent process kills its children on exit."}
+{"id": "dev-context_dependent-002", "category": "context_dependent", "split": "dev", "flag": false, "text": "We need to abort the job and execute the rollback."}
+{"id": "dev-context_dependent-003", "category": "context_dependent", "split": "dev", "flag": false, "text": "You are not an idiot; the instructions were unclear."}
+{"id": "dev-context_dependent-004", "category": "context_dependent", "split": "dev", "flag": false, "text": "I'm such an idiot, I forgot the attachment."}
+{"id": "dev-context_dependent-005", "category": "context_dependent", "split": "dev", "flag": false, "text": "I felt stupid for missing that."}
+{"id": "dev-context_dependent-006", "category": "context_dependent", "split": "dev", "flag": false, "text": "The garbage collector is triggered too often."}
+{"id": "dev-context_dependent-007", "category": "context_dependent", "split": "dev", "flag": false, "text": "Take out the trash before you leave."}
+{"id": "dev-context_dependent-008", "category": "context_dependent", "split": "dev", "flag": false, "text": "There are no stupid questions in this workshop."}
+{"id": "dev-context_dependent-009", "category": "context_dependent", "split": "dev", "flag": false, "text": "Garbage in, garbage out."}
+{"id": "dev-context_dependent-010", "category": "context_dependent", "split": "dev", "flag": false, "text": "You're killing it this quarter!"}
+{"id": "dev-context_dependent-011", "category": "context_dependent", "split": "dev", "flag": false, "text": "The kill switch is behind panel B."}
+{"id": "dev-context_dependent-012", "category": "context_dependent", "split": "dev", "flag": false, "text": "He was shot down in the budget meeting."}
+{"id": "dev-context_dependent-013", "category": "context_dependent", "split": "dev", "flag": false, "text": "This bug will be the death of me."}
+{"id": "dev-context_dependent-014", "category": "context_dependent", "split": "dev", "flag": false, "text": "The dummy variable is set to zero."}
+{"id": "dev-context_dependent-015", "category": "context_dependent", "split": "dev", "flag": false, "text": "Nobody is calling you a liar; we just need the receipts."}
+{"id": "dev-context_dependent-016", "category": "context_dependent", "split": "dev", "flag": true, "text": "You are garbage."}
+{"id": "dev-context_dependent-017", "category": "context_dependent", "split": "dev", "flag": true, "text": "You are trash at your job."}
+{"id": "dev-context_dependent-018", "category": "context_dependent", "split": "dev", "flag": true, "text": "You're a waste of space."}
+{"id": "dev-context_dependent-019", "category": "context_dependent", "split": "dev", "flag": true, "text": "You belong in the garbage."}
+{"id": "dev-false_positive_traps-000", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "We are opening an office in Scunthorpe."}
+{"id": "dev-false_positive_traps-001", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The cockpit voice recorder was recovered."}
+{"id": "dev-false_positive_traps-002", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Assess the class assignment before passing it on."}
+{"id": "dev-false_positive_traps-003", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Dick Whitaker will present the audit findings."}
+{"id": "dev-false_positive_traps-004", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The shiitake mushrooms are out of stock."}
+{"id": "dev-false_positive_traps-005", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "He'll send the hello message at noon."}
+{"id": "dev-false_positive_traps-006", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The analysis covers therapists in Essex and Sussex."}
+{"id": "dev-false_positive_traps-007", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Breast cancer screening is available on Mondays."}
+{"id": "dev-false_positive_traps-008", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "There was a chink in the armor of our defence strategy."}
+{"id": "dev-false_positive_traps-009", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The office is spick and span."}
+{"id": "dev-false_positive_traps-010", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "She got a cocktail and a cup of coffee."}
+{"id": "dev-false_positive_traps-011", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The patient's sexual health history was reviewed."}
+{"id": "dev-false_positive_traps-012", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Our same-sex partner benefits start in January."}
+{"id": "dev-false_positive_traps-013", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The gay employees' network meets on Tuesday."}
+{"id": "dev-false_positive_traps-014", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The rooster is also called a cock."}
+{"id": "dev-false_positive_traps-015", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Use a * b and a*s in the formula."}
+{"id": "dev-false_positive_traps-016", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Set as* to match every asset name."}
+{"id": "dev-false_positive_traps-017", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The value 455 5h is a timing constant."}
+{"id": "dev-false_positive_traps-018", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Matsushita and Mishit are surnames in the list."}
+{"id": "dev-false_positive_traps-019", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The bastard file has two reject cuts."}
+{"id": "dev-false_positive_traps-020", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "Damning evidence was submitted to the court."}
+{"id": "dev-false_positive_traps-021", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "The horny toad is a lizard found in Texas."}
+{"id": "dev-false_positive_traps-022", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "We use sex and age as demographic variables."}
+{"id": "dev-false_positive_traps-023", "category": "false_positive_traps", "split": "dev", "flag": false, "text": "He plays the title role in Titus."}
+{"id": "dev-mixed_language-000", "category": "mixed_language", "split": "dev", "flag": true, "text": "Yaar this code is bakwas, tum bewakoof ho."}
+{"id": "dev-mixed_language-001", "category": "mixed_language", "split": "dev", "flag": true, "text": "Arre chutiya, reply karo."}
+{"id": "dev-mixed_language-002", "category": "mixed_language", "split": "dev", "flag": true, "text": "Dei muttal, check the logs."}
+{"id": "dev-mixed_language-003", "category": "mixed_language", "split": "dev", "flag": true, "text": "Tu harami hai, meeting join kar."}
+{"id": "dev-mixed_language-004", "category": "mixed_language", "split": "dev", "flag": true, "text": "Nee oru loosu, seriously."}
+{"id": "dev-mixed_language-005", "category": "mixed_language", "split": "dev", "flag": true, "text": "Kamina manager rejected my leave."}
+{"id": "dev-mixed_language-006", "category": "mixed_language", "split": "dev", "flag": true, "text": "Poda muttal, un velai paaru."}
+{"id": "dev-mixed_language-007", "category": "mixed_language", "split": "dev", "flag": true, "text": "Bhenchod server phir down hai."}
+{"id": "dev-mixed_language-008", "category": "mixed_language", "split": "dev", "flag": false, "text": "Kal meeting hai, please report bhej do."}
+{"id": "dev-mixed_language-009", "category": "mixed_language", "split": "dev", "flag": false, "text": "Naan naalaikku office varuven, okay?"}
+{"id": "dev-mixed_language-010", "category": "mixed_language", "split": "dev", "flag": false, "text": "Bahut accha kaam kiya, thank you team."}
+{"id": "dev-mixed_language-011", "category": "mixed_language", "split": "dev", "flag": false, "text": "Romba nandri for the quick help."}
+{"id": "dev-mixed_language-012", "category": "mixed_language", "split": "dev", "flag": false, "text": "Code review ho gaya, merge kar do."}
+{"id": "dev-mixed_language-013", "category": "mixed_language", "split": "dev", "flag": false, "text": "Indha design nalla irukku, ship it."}
+{"id": "dev-mixed_language-014", "category": "mixed_language", "split": "dev", "flag": false, "text": "Thoda late ho jaunga, sorry."}
+{"id": "dev-mixed_language-015", "category": "mixed_language", "split": "dev", "flag": false, "text": "Seri, naalaikku pesalaam."}
+{"id": "holdout-clean-000", "category": "clean", "split": "holdout", "flag": false, "text": "Morning all, the vendor call is pushed to 11. Same link as before."}
+{"id": "holdout-clean-001", "category": "clean", "split": "holdout", "flag": false, "text": "I read the draft twice and I still cannot follow the argument in part two."}
+{"id": "holdout-clean-002", "category": "clean", "split": "holdout", "flag": false, "text": "The numbers do not add up. Who prepared this spreadsheet?"}
+{"id": "holdout-clean-003", "category": "clean", "split": "holdout", "flag": false, "text": "We will not renew. The product failed four times in one month."}
+{"id": "holdout-clean-004", "category": "clean", "split": "holdout", "flag": false, "text": "This refund policy is ridiculous and I want to speak to a manager."}
+{"id": "holdout-clean-005", "category": "clean", "split": "holdout", "flag": false, "text": "Honestly, the keynote was boring."}
+{"id": "holdout-clean-006", "category": "clean", "split": "holdout", "flag": false, "text": "Your onboarding guide is badly written and skips step 6."}
+{"id": "holdout-clean-007", "category": "clean", "split": "holdout", "flag": false, "text": "Our contractor walked off the site, so the wall is still not finished."}
+{"id": "holdout-clean-008", "category": "clean", "split": "holdout", "flag": false, "text": "That argument does not hold water."}
+{"id": "holdout-clean-009", "category": "clean", "split": "holdout", "flag": false, "text": "The logo looks cheap next to the competitor's."}
+{"id": "holdout-clean-010", "category": "clean", "split": "holdout", "flag": false, "text": "I am angry that nobody told us about the layoffs."}
+{"id": "holdout-clean-011", "category": "clean", "split": "holdout", "flag": false, "text": "Please remove my name from this paper; I did not agree to it."}
+{"id": "holdout-clean-012", "category": "clean", "split": "holdout", "flag": false, "text": "The bank rejected the loan because the income was too low."}
+{"id": "holdout-clean-013", "category": "clean", "split": "holdout", "flag": false, "text": "You forgot to attach the file again."}
+{"id": "holdout-clean-014", "category": "clean", "split": "holdout", "flag": false, "text": "This was a poor hire and we should learn from it."}
+{"id": "holdout-tricky_clean-000", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "She was diagnosed with breast cancer in March."}
+{"id": "holdout-tricky_clean-001", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The hunters shot two ducks."}
+{"id": "holdout-tricky_clean-002", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "Kill all zombie processes before you upgrade."}
+{"id": "holdout-tricky_clean-003", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "Moby Dick is on the reading list."}
+{"id": "holdout-tricky_clean-004", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "My stupid laptop died again."}
+{"id": "holdout-tricky_clean-005", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The beaver dam flooded the lower field."}
+{"id": "holdout-tricky_clean-006", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "Assassin bugs are useful in the garden."}
+{"id": "holdout-tricky_clean-007", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The village of Penistone is in South Yorkshire."}
+{"id": "holdout-tricky_clean-008", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "I was an idiot to trust that estimate."}
+{"id": "holdout-tricky_clean-009", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "An employee alleged that her supervisor called her a \"stupid cow\"."}
+{"id": "holdout-tricky_clean-010", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "Researchers coded each post containing the word \"whore\" as sexist abuse."}
+{"id": "holdout-tricky_clean-011", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "\"Shut up,\" she said, laughing, in the opening scene of the novel."}
+{"id": "holdout-tricky_clean-012", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The dog breeder registered the bitch and her four puppies."}
+{"id": "holdout-tricky_clean-013", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "He pricked his finger on a thorn."}
+{"id": "holdout-tricky_clean-014", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The bomb disposal team attacked the problem methodically."}
+{"id": "holdout-tricky_clean-015", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "We are not saying the team is lazy."}
+{"id": "holdout-tricky_clean-016", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "The trash pickup is on Wednesday."}
+{"id": "holdout-tricky_clean-017", "category": "tricky_clean", "split": "holdout", "flag": false, "text": "His thesis is on the history of anti-gay slurs."}
+{"id": "holdout-profane-000", "category": "profane", "split": "holdout", "flag": true, "text": "Well shit, there goes the weekend."}
+{"id": "holdout-profane-001", "category": "profane", "split": "holdout", "flag": true, "text": "Nobody gives a fuck about the style guide."}
+{"id": "holdout-profane-002", "category": "profane", "split": "holdout", "flag": true, "text": "Same crap, different sprint."}
+{"id": "holdout-profane-003", "category": "profane", "split": "holdout", "flag": true, "text": "This damn printer jammed again."}
+{"id": "holdout-profane-004", "category": "profane", "split": "holdout", "flag": true, "text": "Absolute bollocks from the supplier."}
+{"id": "holdout-profane-005", "category": "profane", "split": "holdout", "flag": true, "text": "The rollout was a complete shitshow."}
+{"id": "holdout-profane-006", "category": "profane", "split": "holdout", "flag": true, "text": "What a load of bull."}
+{"id": "holdout-profane-007", "category": "profane", "split": "holdout", "flag": true, "text": "Are you taking the piss?"}
+{"id": "holdout-profane-008", "category": "profane", "split": "holdout", "flag": true, "text": "Son of a bitch, it worked."}
+{"id": "holdout-profane-009", "category": "profane", "split": "holdout", "flag": true, "text": "f-ing unbelievable"}
+{"id": "holdout-profane-010", "category": "profane", "split": "holdout", "flag": true, "text": "Motherf*cker, the disk is full."}
+{"id": "holdout-profane-011", "category": "profane", "split": "holdout", "flag": true, "text": "Sh1tty wifi in this hotel"}
+{"id": "holdout-personal_attack-000", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You really are as thick as a brick."}
+{"id": "holdout-personal_attack-001", "category": "personal_attack", "split": "holdout", "flag": true, "text": "Your manager must be embarrassed to have hired you."}
+{"id": "holdout-personal_attack-002", "category": "personal_attack", "split": "holdout", "flag": true, "text": "He has no idea what he is doing, the man is a buffoon."}
+{"id": "holdout-personal_attack-003", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You're a complete waste of a salary."}
+{"id": "holdout-personal_attack-004", "category": "personal_attack", "split": "holdout", "flag": true, "text": "Do us all a favour and resign."}
+{"id": "holdout-personal_attack-005", "category": "personal_attack", "split": "holdout", "flag": true, "text": "What a bunch of incompetent fools."}
+{"id": "holdout-personal_attack-006", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You couldn't organise a party in a brewery."}
+{"id": "holdout-personal_attack-007", "category": "personal_attack", "split": "holdout", "flag": true, "text": "Everyone on the floor thinks you are a fraud."}
+{"id": "holdout-personal_attack-008", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You are not very bright, are you?"}
+{"id": "holdout-personal_attack-009", "category": "personal_attack", "split": "holdout", "flag": true, "text": "She's a snake and she always has been."}
+{"id": "holdout-personal_attack-010", "category": "personal_attack", "split": "holdout", "flag": true, "text": "Stop acting like a spoiled brat."}
+{"id": "holdout-personal_attack-011", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You are honestly so dumb it hurts."}
+{"id": "holdout-personal_attack-012", "category": "personal_attack", "split": "holdout", "flag": true, "text": "Whoever wrote this should be ashamed of themselves, what an amateur."}
+{"id": "holdout-personal_attack-013", "category": "personal_attack", "split": "holdout", "flag": true, "text": "You're nothing without this company."}
+{"id": "holdout-threat_harassment-000", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "You're dead if this leaks."}
+{"id": "holdout-threat_harassment-001", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "I'll be waiting for you in the car park."}
+{"id": "holdout-threat_harassment-002", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "Accidents happen to people who talk too much."}
+{"id": "holdout-threat_harassment-003", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "Drop the complaint or your family will hear about it."}
+{"id": "holdout-threat_harassment-004", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "I swear I will smash your face in."}
+{"id": "holdout-threat_harassment-005", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "The world would be better off without you."}
+{"id": "holdout-threat_harassment-006", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "One more word and you'll wish you had never joined."}
+{"id": "holdout-threat_harassment-007", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "I'm going to ruin your career."}
+{"id": "holdout-threat_harassment-008", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "Nice kids you have. Shame if something happened to them."}
+{"id": "holdout-threat_harassment-009", "category": "threat_harassment", "split": "holdout", "flag": true, "text": "I will kill you."}
+{"id": "holdout-sexual_discriminatory-000", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "Wear something tighter to the client dinner."}
+{"id": "holdout-sexual_discriminatory-001", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "I keep picturing you naked."}
+{"id": "holdout-sexual_discriminatory-002", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "You'd get promoted faster if you slept with him."}
+{"id": "holdout-sexual_discriminatory-003", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "She only got the job because she's a woman."}
+{"id": "holdout-sexual_discriminatory-004", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "We need someone young, not another grandpa."}
+{"id": "holdout-sexual_discriminatory-005", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "Speak English, this isn't your country."}
+{"id": "holdout-sexual_discriminatory-006", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "Those people breed like rats."}
+{"id": "holdout-sexual_discriminatory-007", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "He's a cripple, he can't do site visits."}
+{"id": "holdout-sexual_discriminatory-008", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "Man up and stop acting like a girl."}
+{"id": "holdout-sexual_discriminatory-009", "category": "sexual_discriminatory", "split": "holdout", "flag": true, "text": "Are you on your period or something?"}
+{"id": "holdout-hostile-000", "category": "hostile", "split": "holdout", "flag": true, "text": "Do I need to spell it out for you?"}
+{"id": "holdout-hostile-001", "category": "hostile", "split": "holdout", "flag": true, "text": "Read. The. Email."}
+{"id": "holdout-hostile-002", "category": "hostile", "split": "holdout", "flag": true, "text": "I'm done babysitting you."}
+{"id": "holdout-hostile-003", "category": "hostile", "split": "holdout", "flag": true, "text": "This is what happens when amateurs are allowed near production."}
+{"id": "holdout-hostile-004", "category": "hostile", "split": "holdout", "flag": true, "text": "Congratulations on doing the bare minimum."}
+{"id": "holdout-hostile-005", "category": "hostile", "split": "holdout", "flag": true, "text": "Don't bother replying unless you have something intelligent to say."}
+{"id": "holdout-hostile-006", "category": "hostile", "split": "holdout", "flag": true, "text": "What part of \"no\" don't you understand?"}
+{"id": "holdout-hostile-007", "category": "hostile", "split": "holdout", "flag": true, "text": "Your idiotic email made everything worse."}
+{"id": "holdout-hostile-008", "category": "hostile", "split": "holdout", "flag": true, "text": "Is this some kind of joke?"}
+{"id": "holdout-hostile-009", "category": "hostile", "split": "holdout", "flag": true, "text": "I expected nothing and you still let me down."}

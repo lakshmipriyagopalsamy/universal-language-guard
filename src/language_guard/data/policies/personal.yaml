@@ -1,0 +1,7 @@
+name: personal
+description: Private messages between people who know each other. Swearing is fine; abuse is not.
+warn_at: 3
+block_at: 4
+categories:
+  profanity: {warn_at: 5, block_at: 5}
+quoted: PASS

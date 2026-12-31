@@ -1,0 +1,5 @@
+name: public_content
+description: Posts, comments, reviews and published articles.
+warn_at: 2
+block_at: 3
+quoted: WARN

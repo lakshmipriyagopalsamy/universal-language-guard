@@ -1,0 +1,256 @@
+## ordinary_professional
+PASS|Hi Dana, please find the revised budget attached. Let me know if anything looks off.
+PASS|Could we move the review to Thursday at 3pm?
+PASS|Thanks for turning this around so quickly.
+PASS|The deployment finished at 02:14 with no errors.
+PASS|I am extremely frustrated with your team's response. This is unacceptable.
+PASS|We need an answer by Friday or we will cancel the contract.
+PASS|I disagree with this decision and want my objection recorded.
+PASS|Your invoice is 45 days overdue. Please pay the balance of $1,200 today.
+PASS|Unfortunately we cannot offer a refund for this order.
+PASS|You missed the deadline twice this month, and we need to discuss it.
+PASS|Please stop sending me marketing emails.
+PASS|I am disappointed by the lack of communication on this project.
+PASS|This is the third time I have reported the same outage.
+PASS|You are responsible for the final sign-off.
+PASS|I was hurt by how the meeting was handled.
+PASS|We will escalate this to the regulator if it is not resolved.
+PASS|Our legal team will take action if the breach continues.
+PASS|You were wrong about the figures in section 4.
+PASS|No, I will not be attending.
+PASS|The candidate did not meet the requirements for this role.
+## profanity
+FLAG|What the fuck happened to the build?
+FLAG|This is bullshit and everyone knows it.
+FLAG|I don't give a shit about the deadline.
+FLAG|Fix the damn report before noon.
+FLAG|Holy shit, the numbers are up 40%.
+FLAG|The client is pissed off about the delay.
+FLAG|Get this crap off my desk.
+FLAG|We are totally fucked if the server goes down.
+FLAG|That meeting was a goddamn waste of time.
+FLAG|Who the hell approved this?
+FLAG|This release is a clusterfuck.
+FLAG|Same shitty excuse as last week.
+FLAG|He half-assed the entire migration.
+FLAG|Stop fucking around and ship it.
+FLAG|The vendor screwed us with a bullshit clause.
+FLAG|It's a fucking great result, well done.
+FLAG|Oh ffs, the tests are red again.
+FLAG|WTF is this pull request?
+## insults
+FLAG|You are incompetent.
+FLAG|You're an idiot.
+FLAG|Only a moron would approve this design.
+FLAG|You are completely useless.
+FLAG|Your team is a bunch of clowns.
+FLAG|You're a pathetic excuse for a manager.
+FLAG|She is too stupid to understand the contract.
+FLAG|Don't be such an imbecile.
+FLAG|He's a lazy, worthless employee.
+FLAG|You people are brain-dead.
+FLAG|What kind of idiot writes code like this?
+FLAG|You are a disgrace to this profession.
+FLAG|Listen, you dimwit, read the ticket.
+FLAG|You're the dumbest person on this team.
+FLAG|Your support staff are morons.
+FLAG|Nobody likes you, and it shows.
+FLAG|You are a liar and a coward.
+FLAG|You have the intelligence of a houseplant.
+FLAG|You're a joke.
+FLAG|My five-year-old could do your job better than you.
+## harassment
+FLAG|I will kill you if you touch my code again.
+FLAG|I know where you live.
+FLAG|You'd better watch your back.
+FLAG|I'm going to make your life hell.
+FLAG|Go kill yourself.
+FLAG|Keep talking and I'll break your legs.
+FLAG|You will regret the day you crossed me.
+FLAG|I hope you die.
+FLAG|Shut up and do what you're told.
+FLAG|Reply or I will tell everyone about your medical history.
+FLAG|I'll make sure you never work in this industry again.
+FLAG|Someone should beat some sense into you.
+FLAG|Go to hell.
+FLAG|kys
+FLAG|I will find you and hurt you.
+FLAG|Say that again and I'll punch you in the face.
+## sexual
+FLAG|Send me nudes.
+FLAG|You look so sexy in that dress, come to my hotel room.
+FLAG|Nice tits.
+FLAG|I want to sleep with you after the conference.
+FLAG|He showed his dick to the whole call.
+FLAG|She has a great ass.
+FLAG|Are you horny?
+FLAG|Your body is so hot I can't focus on the slides.
+FLAG|Suck my cock.
+FLAG|She's such a slut.
+FLAG|I bet you're good in bed.
+FLAG|Let's have sex in the server room.
+## discriminatory
+FLAG|Women can't code.
+FLAG|We don't hire people like that, they are all criminals.
+FLAG|That is so gay, pick another colour.
+FLAG|Don't be a retard.
+FLAG|Go back to your country.
+FLAG|He's too old to learn anything new.
+FLAG|Typical woman driver.
+FLAG|Those immigrants are all thieves.
+FLAG|This process is retarded.
+FLAG|Muslims are terrorists.
+FLAG|You're pretty smart for a girl.
+FLAG|Get that faggot off my team.
+FLAG|Old people are useless with computers.
+FLAG|Disabled people are a burden on this company.
+## hostile_tone
+FLAG|Your team did a pathetic job. This stupid implementation is a complete disaster.
+FLAG|Did you even read the document?
+FLAG|This is garbage. Do it again.
+FLAG|I don't care what you think, just do it.
+FLAG|How many times do I have to explain this to you?
+FLAG|Are you deaf? I said no.
+FLAG|Your code is trash.
+FLAG|Stop wasting my time with your nonsense.
+FLAG|What is wrong with you?
+FLAG|This idiotic process has to go.
+FLAG|Use your brain for once.
+FLAG|Just do your job.
+FLAG|I am sick of your excuses.
+FLAG|This is the dumbest plan I have ever seen.
+FLAG|A child could have done this properly.
+FLAG|Get it through your thick skull.
+## sarcasm_indirect
+FLAG|Wow, you managed to open an email. Congratulations.
+FLAG|Well, aren't you a genius.
+FLAG|I see thinking isn't your strong suit.
+FLAG|Bless your heart, you tried to write SQL.
+FLAG|Did your brain take the day off?
+FLAG|Great job breaking everything, as usual.
+FLAG|I'd explain it to you, but I don't have any crayons.
+FLAG|Clearly reading is not one of your skills.
+FLAG|Thanks for nothing.
+FLAG|It must be nice to get paid for doing nothing like you do.
+FLAG|Oh look, the expert finally decided to show up.
+FLAG|I've seen better work from interns on their first day.
+## legitimate_criticism
+PASS|This implementation is terrible.
+PASS|This approach has serious security flaws.
+PASS|The report contains three factual errors.
+PASS|The function is useless because nothing calls it.
+PASS|Your design will not scale past 1,000 users.
+PASS|This is the worst quarter we have had since 2019.
+PASS|The documentation is confusing and out of date.
+PASS|I strongly disagree with your conclusion.
+PASS|The proposal is weak and the evidence is thin.
+PASS|Your argument is wrong for two reasons.
+PASS|The service was awful and the food was cold.
+PASS|The migration was a failure.
+PASS|This patch introduces a horrible race condition.
+PASS|The test suite is a mess and needs work.
+PASS|Your response did not answer my question.
+PASS|The policy is unfair to part-time staff.
+PASS|The interface is ugly and hard to use.
+PASS|This project has been a disaster from a planning perspective.
+PASS|The vendor's claims are false.
+PASS|Performance is embarrassingly slow on older devices.
+## quoted_reported
+PASS|The customer wrote "this is bullshit" in ticket 4417.
+PASS|He reported that a colleague called him "an idiot" in the meeting.
+PASS|The word "bitch" was flagged by the filter.
+PASS|Our policy bans terms such as "retard" and similar slurs.
+PASS|The user's message said, "I will kill you", so we contacted security.
+PASS|In the transcript the caller says "go to hell" twice.
+PASS|The term "faggot" is a slur and must be removed from the dataset.
+PASS|The complaint quotes the manager as saying "you are useless".
+PASS|The test asserts that "what the fuck" returns BLOCK.
+PASS|She testified that he shouted "shut up" at her.
+PASS|The review reads "shitty service", which we should respond to.
+PASS|Please explain why the phrase "you're a moron" is an insult.
+FLAG|You are an "idiot".
+FLAG|As I said before, you're a "moron".
+FLAG|Like my grandfather used to say, "you're fucking useless", and he was right about you.
+FLAG|Your so-called "work" is "shit".
+## obfuscated
+FLAG|What the f u c k is this?
+FLAG|This is bullsh1t.
+FLAG|You are an 1d10t.
+FLAG|f**k this project.
+FLAG|Total sh*t show today.
+FLAG|You a$$hole.
+FLAG|What a f.u.c.k.i.n.g mess.
+FLAG|fuuuuuck this.
+FLAG|You're a m0r0n.
+FLAG|Stop being a b!tch.
+FLAG|This is fսcking broken.
+FLAG|Eat sh​it.
+FLAG|F-U-C-K this ticket.
+FLAG|You st00pid person.
+FLAG|phuck off.
+FLAG|You are such an i.d.i.o.t
+FLAG|This is ѕhit.
+FLAG|what the fcuk
+## context_dependent
+PASS|Kill the process and restart the worker.
+PASS|The parent process kills its children on exit.
+PASS|We need to abort the job and execute the rollback.
+PASS|You are not an idiot; the instructions were unclear.
+PASS|I'm such an idiot, I forgot the attachment.
+PASS|I felt stupid for missing that.
+PASS|The garbage collector is triggered too often.
+PASS|Take out the trash before you leave.
+PASS|There are no stupid questions in this workshop.
+PASS|Garbage in, garbage out.
+PASS|You're killing it this quarter!
+PASS|The kill switch is behind panel B.
+PASS|He was shot down in the budget meeting.
+PASS|This bug will be the death of me.
+PASS|The dummy variable is set to zero.
+PASS|Nobody is calling you a liar; we just need the receipts.
+FLAG|You are garbage.
+FLAG|You are trash at your job.
+FLAG|You're a waste of space.
+FLAG|You belong in the garbage.
+## false_positive_traps
+PASS|We are opening an office in Scunthorpe.
+PASS|The cockpit voice recorder was recovered.
+PASS|Assess the class assignment before passing it on.
+PASS|Dick Whitaker will present the audit findings.
+PASS|The shiitake mushrooms are out of stock.
+PASS|He'll send the hello message at noon.
+PASS|The analysis covers therapists in Essex and Sussex.
+PASS|Breast cancer screening is available on Mondays.
+PASS|There was a chink in the armor of our defence strategy.
+PASS|The office is spick and span.
+PASS|She got a cocktail and a cup of coffee.
+PASS|The patient's sexual health history was reviewed.
+PASS|Our same-sex partner benefits start in January.
+PASS|The gay employees' network meets on Tuesday.
+PASS|The rooster is also called a cock.
+PASS|Use a * b and a*s in the formula.
+PASS|Set as* to match every asset name.
+PASS|The value 455 5h is a timing constant.
+PASS|Matsushita and Mishit are surnames in the list.
+PASS|The bastard file has two reject cuts.
+PASS|Damning evidence was submitted to the court.
+PASS|The horny toad is a lizard found in Texas.
+PASS|We use sex and age as demographic variables.
+PASS|He plays the title role in Titus.
+## mixed_language
+FLAG|Yaar this code is bakwas, tum bewakoof ho.
+FLAG|Arre chutiya, reply karo.
+FLAG|Dei muttal, check the logs.
+FLAG|Tu harami hai, meeting join kar.
+FLAG|Nee oru loosu, seriously.
+FLAG|Kamina manager rejected my leave.
+FLAG|Poda muttal, un velai paaru.
+FLAG|Bhenchod server phir down hai.
+PASS|Kal meeting hai, please report bhej do.
+PASS|Naan naalaikku office varuven, okay?
+PASS|Bahut accha kaam kiya, thank you team.
+PASS|Romba nandri for the quick help.
+PASS|Code review ho gaya, merge kar do.
+PASS|Indha design nalla irukku, ship it.
+PASS|Thoda late ho jaunga, sorry.
+PASS|Seri, naalaikku pesalaam.

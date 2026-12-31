@@ -1,0 +1,13 @@
+name: professional
+description: Workplace email, chat, documents and code review.
+# Severity: 1 mild, 2 inappropriate, 3 strong, 4 severe. 5 means "never".
+warn_at: 2
+block_at: 4
+categories:
+  insult: {block_at: 3}
+  harassment: {block_at: 3}
+  sexual: {block_at: 3}
+  discriminatory: {block_at: 3}
+quoted: PASS          # strongest action allowed for reported or quoted language
+allow: []             # terms this organisation accepts
+block: []             # extra terms this organisation always blocks
