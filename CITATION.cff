@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or its benchmark, please cite it as below."
+title: "Universal Language Guard: audience-aware language checking and rewrite verification for AI-assisted communication"
+abstract: >-
+  An AI agent skill and offline Python engine that check whether a text suits its audience, explain
+  any problem, and help rewrite it without losing the author's point. It provides editable audience
+  policies, explicit protection for legitimate criticism and quoted language, and a rewrite check
+  that detects changed amounts, dates, links and identifiers. Includes a small benchmark whose texts
+  and labels were written by an AI model and have not yet been reviewed by people. English only.
+type: software
+version: 0.1.0
+date-released: 2026-12-31
+license: Apache-2.0
+repository-code: "https://github.com/lakshmipriyagopalsamy/universal-language-guard"
+url: "https://github.com/lakshmipriyagopalsamy/universal-language-guard"
+authors:
+  - family-names: Gopalsamy
+    given-names: Lakshmi Priya
+    orcid: "https://orcid.org/0009-0002-3628-2540"
+keywords:
+  - AI agent skills
+  - content moderation
+  - language safety
+  - abusive language detection
+  - policy as code
+  - rewrite verification
