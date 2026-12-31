@@ -2,16 +2,42 @@
 
 [![skills.sh](https://skills.sh/b/lakshmipriyagopalsamy/universal-language-guard)](https://skills.sh/lakshmipriyagopalsamy/universal-language-guard)
 
-Checks whether a text suits its audience, explains any problem, and helps rewrite it without
-losing the point. It flags abuse, not criticism: "This implementation is terrible" passes, and
-"You are incompetent" does not.
+**Write with clarity. Communicate with care.**
 
-There are two parts, and they do different jobs:
+A message can be grammatically correct and still sound harsh. It can hurt without a single swear
+word. And strong criticism is not abuse. Universal Language Guard reviews the words behind your
+message, not just the grammar, and helps you fix a problem without losing your point.
 
-- **The `language-guard` skill** has your AI assistant judge the text in context. It catches
-  insults with no swear words, veiled threats and stereotypes.
+> **Draft:** Your team did a pathetic job. We need a fix by Friday.
+>
+> **Flagged:** "pathetic job" shows contempt instead of saying what was wrong.
+>
+> **Suggested:** Your team's work did not meet expectations. We need a fix by Friday.
+
+"This implementation is terrible" passes. "You are incompetent" does not.
+
+## Where it helps
+
+- **Work email and chat:** catch harsh wording and personal remarks before you send.
+- **Personal messages:** say how you feel without wording you may regret.
+- **Customer replies:** stay considerate when handling complaints and disagreements.
+- **Public posts:** check for offensive, discriminatory or hostile language before publishing.
+- **AI-written drafts:** review what your assistant wrote, beyond grammar and spelling.
+
+## Three principles
+
+1. **Context matters.** The same words can suit one audience and not another.
+2. **Criticism is not abuse.** Direct feedback, disagreement and complaints are left alone.
+3. **Your intent stays yours.** Rewrites aim to keep your facts, requests, deadlines and strength.
+
+## Two parts
+
+- **The `language-guard` skill** has your AI assistant judge the text in context. It looks for
+  insults with no swear words, veiled threats and stereotypes as well as swearing.
 - **The Python engine** (optional) applies fixed rules. It is fast, repeatable and offline, and good
   at disguised spellings and slurs. On its own it misses most contextual abuse.
+
+It is a communication aid, not a guarantee. You decide what to send.
 
 ## Install the skill
 
@@ -191,6 +217,15 @@ Unknown keys are rejected, so a typo cannot quietly weaken a policy.
 [glin-profanity](https://github.com/GLINCKER/glin-profanity) also ships an agent skill and covers 24
 languages. Choose it, badwords-py or profanex if you need fast word filtering. This project focuses
 on audience policies, contextual judgement and faithful rewrites.
+
+## Why I built it
+
+AI makes it easy to write a message quickly. Whether that message says what we intend, in a way that
+suits the person receiving it, is a different question. Word filters look for bad words, but real
+communication is more nuanced. I wanted a tool that knows the difference between legitimate criticism
+and harmful language, considers the audience, and helps improve a message without changing its intent.
+
+Created by [Lakshmi Priya Gopalsamy](https://lakshmipriyagopalsamy.com/).
 
 ## License
 
