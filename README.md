@@ -50,6 +50,20 @@ The project is Universal Language Guard; the skill it installs is called `langua
 
 Then ask in plain words: "Check this email before I send it."
 
+### What you need
+
+- **Mac, Windows or Linux.** The command is the same on all three. Use Terminal on Mac or Linux, and
+  PowerShell or Command Prompt on Windows. So far we have only tested it on a Mac.
+- **[Node.js](https://nodejs.org) 22.20 or newer.** Check with `node --version`.
+- **An AI coding tool that supports skills,** such as Claude Code. See [Compatibility](#compatibility).
+
+If PowerShell says that running scripts is disabled, use Command Prompt, or type `npx.cmd` instead of
+`npx`.
+
+**No terminal, or using a chat app?** You do not need to install anything. Copy the instructions from
+[`SKILL.md`](skills/language-guard/SKILL.md) into your app, as described under
+[ChatGPT, Gemini and other chat apps](#chatgpt-gemini-and-other-chat-apps).
+
 ## Use it automatically
 
 There is no command to type and nothing to configure. The skill asks your assistant to use it
