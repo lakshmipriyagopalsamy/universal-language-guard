@@ -17,9 +17,35 @@ There are two parts, and they do different jobs:
 npx skills add lakshmipriyagopalsamy/universal-language-guard
 ```
 
-Then ask your assistant, for example, "Check this email before I send it."
+Then ask in plain words: "Check this email before I send it."
 
-Installing the skill does not monitor anything. It runs when your assistant uses it.
+## Use it automatically
+
+You do not need to type a command. Once the skill is installed, your assistant can load it when a
+request matches, such as "Check this email before I send it" or "Make this reply less harsh".
+
+The assistant decides when to load a skill, so it can miss one. To make checks more consistent, add
+this line to your standing instructions (`CLAUDE.md`, `AGENTS.md` or your tool's equivalent):
+
+> Before giving me any email, message, comment or post, check it with the language-guard skill and
+> fix problems without changing my meaning.
+
+This is still an instruction to a model, not a guarantee. If every message must be checked, call
+the [Python engine](#use-the-engine) from your application, with a `judge` for context.
+
+### ChatGPT, Gemini and other chat apps
+
+If your app cannot install skills, copy everything below the `---` header in
+[`SKILL.md`](skills/language-guard/SKILL.md) into the instructions of a custom GPT, a Gem or a
+project. It then applies to the chats you start there. The steps that use the Python engine are
+optional and are skipped if it is not installed.
+
+The skill has only been tested with Claude. Results with other models may differ.
+
+### What it cannot do
+
+It does not see what you type directly into an email or chat app. It only checks text that you give
+to your assistant.
 
 ## Results
 
