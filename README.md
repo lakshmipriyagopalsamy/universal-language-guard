@@ -17,14 +17,19 @@ There are two parts, and they do different jobs:
 npx skills add lakshmipriyagopalsamy/universal-language-guard
 ```
 
+The project is Universal Language Guard; the skill it installs is called `language-guard`.
+
 Then ask in plain words: "Check this email before I send it."
 
 ## Use it automatically
 
-You do not need to type a command. Once the skill is installed, your assistant can load it when a
-request matches, such as "Check this email before I send it" or "Make this reply less harsh".
+There is no command to type and nothing to configure. The skill tells your assistant to use it
+whenever it drafts or edits something other people will read, and when you ask for a check. On its
+own drafts it works silently and speaks up only if something matters.
 
-The assistant decides when to load a skill, so it can miss one. To make checks more consistent, add
+### Optional: stricter checking
+
+The assistant decides when to load a skill, so it can miss one. If you want a stronger reminder, add
 this line to your standing instructions (`CLAUDE.md`, `AGENTS.md` or your tool's equivalent):
 
 > Before giving me any email, message, comment or post, check it with the language-guard skill and

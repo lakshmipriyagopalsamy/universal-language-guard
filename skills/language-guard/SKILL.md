@@ -1,6 +1,6 @@
 ---
 name: language-guard
-description: Review text for profanity, insults, threats, harassment, sexual or discriminatory remarks and hostile tone before it is sent or published, and suggest rewrites that keep the author's point. Use when asked to check, clean up or soften the wording of an email, message, customer reply, code review, comment, post or document, or when drafting one that is heated or sensitive. Not for grammar or style editing.
+description: Review text for profanity, insults, threats, harassment, sexual or discriminatory remarks and hostile tone before it is sent or published, and suggest rewrites that keep the author's point. Use when asked to check, clean up or soften wording, and whenever drafting or editing an email, message, customer reply, code review, comment or post that other people will read, even if the user does not ask for a check. Not for grammar-only edits.
 license: Apache-2.0
 ---
 
