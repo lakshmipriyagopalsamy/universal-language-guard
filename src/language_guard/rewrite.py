@@ -4,37 +4,66 @@ from collections import Counter
 
 from .guard import Guard
 
+_WORDS = {w: str(n) for n, w in enumerate(
+    "two three four five six seven eight nine ten eleven twelve".split(), 2)}
+_UNITS = (r"(?:minute|hour|day|week|month|quarter|year|dollar|euro|pound|rupee|percent|copy|item|page|"
+          r"user|person|kg|km|gb|mb|ms)")
+# Order matters: each kind is removed from the text before the next is searched.
 _FACTS = {
     "url": r"https?://[^\s<>\"')]+",
     "email": r"[\w.+-]+@[\w-]+\.[\w.-]*\w",
-    "number": r"[$€£₹]?\d+(?:[.,:/-]\d+)*%?",
-    "date word": r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b|\b(?:today|tomorrow|tonight|noon|midnight)\b|"
-                 r"\b(?:january|february|march|april|june|july|august|september|october|november|december)\b",
-    "negation": r"\b(?:not|never|no|cannot|without)\b|n't\b",
+    "identifier": r"\b(?=[\w-]*[a-z])(?=[\w-]*\d)[a-z][\w-]*\w\b",  # ABC-417, v2, q3
+    "quantity": rf"[$€£₹]?\d+(?:[.,:/-]\d+)*%?(?:[ -]{_UNITS}\b)?",
+    "time": r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b|"
+            r"\b(?:january|february|march|april|june|july|august|september|october|november|december)\b|"
+            r"\b(?:today|tomorrow|tonight|noon|midnight|eod|asap|twice|(?:this|next|last) (?:week|month|year))\b",
 }
+_NEGATION = re.compile(r"\b(?:not|never|no|cannot|without)\b|n't\b")
+
+
+def _plain(text):
+    return text.replace("\u2019", "'")
 
 
 def _facts(text):
-    text = text.lower().replace("\u2019", "'")
-    found = {}
-    for kind, rx in _FACTS.items():
-        items = re.findall(rx, text)
-        text = re.sub(rx, " ", text) if kind in ("url", "email") else text
-        found[kind] = Counter(items)
+    text = _plain(text).lower()
+    text = re.sub(r"\b(?:" + "|".join(_WORDS) + r")\b", lambda m: _WORDS[m.group()], text)
+    text = re.sub(r"\bcopies\b", "copy", re.sub(r"\bpeople\b", "person", text))
+    text = re.sub(rf"\b({_UNITS})s\b", r"\1", text)
+    found = Counter()
+    for rx in _FACTS.values():
+        found.update(re.findall(rx, text))
+        text = re.sub(rx, " ", text)
     return found
 
 
-def check_rewrite(original, revised, guard=None):
-    """Return {ok, status, missing, added, negation_changed}.
+def _names(text):
+    """Capitalised words that are not simply starting a sentence. A heuristic, not a name finder."""
+    words = re.findall(r"(?<![.!?:\n\"'] )(?<![\n\"'])(?<!^)\b[A-Z][a-z]+\b", _plain(text))
+    return {w for w in words if not re.fullmatch(_FACTS["time"], w.lower())}
 
-    This catches dropped or invented numbers, dates, links and addresses. It cannot prove
-    that meaning is preserved: `negation_changed` is only a prompt for a person to look.
+
+def check_rewrite(original, revised, guard=None):
+    """Compare a rewrite with its original.
+
+    ok               revised text passes the policy, and no quantity, date, link, address or
+                     identifier was dropped, changed or invented
+    missing, added   those facts
+    missing_names    capitalised words that disappeared (heuristic)
+    negation_changed the number of negations differs
+    needs_review     a person should compare the two, even if ok is true
+
+    None of this proves that meaning, requests or tone are preserved.
     """
     guard = guard or Guard()
     a, b = _facts(original), _facts(revised)
-    neg_a, neg_b = sum(a.pop("negation").values()), sum(b.pop("negation").values())
-    missing = [x for k in a for x in (a[k] - b[k])]
-    added = [x for k in a for x in (b[k] - a[k])]
+    missing, added = sorted((a - b).elements()), sorted((b - a).elements())
+    kept = set(re.findall(r"\w+", _plain(revised).lower()))
+    missing_names = sorted(n for n in _names(original) if n.lower() not in kept)
+    count = lambda t: len(_NEGATION.findall(_plain(t).lower()))
+    negation_changed = count(original) != count(revised)
     status = guard.check(revised).status
-    return {"ok": status == "PASS" and not missing and not added, "status": status,
-            "missing": missing, "added": added, "negation_changed": neg_a != neg_b}
+    ok = status == "PASS" and not missing and not added
+    return {"ok": ok, "status": status, "missing": missing, "added": added,
+            "missing_names": missing_names, "negation_changed": negation_changed,
+            "needs_review": not ok or negation_changed or bool(missing_names)}

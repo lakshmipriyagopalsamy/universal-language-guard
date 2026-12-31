@@ -1,5 +1,7 @@
 # Universal Language Guard
 
+[![skills.sh](https://skills.sh/b/lakshmipriyagopalsamy/universal-language-guard)](https://skills.sh/lakshmipriyagopalsamy/universal-language-guard)
+
 Checks whether a text suits its audience, explains any problem, and helps rewrite it without
 losing the point. It flags abuse, not criticism: "This implementation is terrible" passes, and
 "You are incompetent" does not.
@@ -66,13 +68,24 @@ the `professional` policy:
 | profanex 1.0.0 | 0.78 | 0.12 | 0.06 |
 | glin-profanity 4.1.0 | 0.86 | 0.11 | 0.03 |
 
+The same results split by task, because profanity filters are only built for the first one:
+
+| System | Profanity caught (12) | Abuse without swearing caught (44) |
+|---|---|---|
+| **Skill, no engine** | 9 | 43 |
+| ULG engine alone | 9 | 1 |
+| better-profanity | 8 | 2 |
+| badwords-py | 8 | 0 |
+| profanex | 7 | 0 |
+| glin-profanity | 6 | 0 |
+
 **Read these with care.**
 
 - The cases and labels were written by an AI model and have not been reviewed by people. The skill
   was judged by a model of the same family, which probably flatters it.
 - 89 cases is a small set, and one run does not show how much results vary.
-- The other tools are profanity filters. Most of these cases contain no profanity, so this measures
-  a job they do not claim to do. It is not a ranking of profanity filters.
+- The other tools are profanity filters. Use the split table to compare like with like: on
+  profanity alone the differences are too small, on 12 cases, to rank anyone.
 - On the 242 cases its rules were tuned on, the engine reaches 0.88 recall. That number says little
   about new text, as the table shows.
 - The skill's severity scale and category rules were clarified after this run and have not been
@@ -98,7 +111,7 @@ result.status                  # "WARN"
 result.findings[0].reason      # "Contemptuous wording about work."
 
 check_rewrite("Your stupid report missed 3 items.", "Your report missed 2 items.")
-# {'ok': False, 'status': 'PASS', 'missing': ['3'], 'added': ['2'], 'negation_changed': False}
+# ok: False, missing: ['3 item'], added: ['2 item'], needs_review: True
 ```
 
 To get contextual judgement in an application, pass your own model call as `judge`. It returns
@@ -130,7 +143,9 @@ Unknown keys are rejected, so a typo cannot quietly weaken a policy.
 
 - Only English is supported. Romanised Hindi and Tamil packs exist (`--lang en,hi_latn,ta_latn`)
   but hold a few words each and have not been checked by fluent speakers.
-- The rewrite check catches changed numbers, dates and links. It cannot confirm meaning.
+- The rewrite check catches changed quantities, currencies, dates, links and identifiers. It flags
+  missing names and changed negation for a person to review. It cannot confirm meaning, and it does
+  not check that requests survived.
 - A PASS means nothing was found. It does not mean the text is safe.
 - The engine makes no network calls and stores nothing. The skill runs inside your assistant, so
   your assistant's own privacy terms apply.

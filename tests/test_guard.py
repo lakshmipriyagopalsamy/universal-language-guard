@@ -83,8 +83,37 @@ def test_rewrite_check():
     a = "Your stupid report missed 3 of 7 items. Fix it by Friday."
     assert check_rewrite(a, "Your report missed 3 of 7 items. Please fix it by Friday.")["ok"]
     r = check_rewrite(a, "Your report missed 3 items. Please fix it by Monday.")
-    assert not r["ok"] and set(r["missing"]) == {"7", "friday"} and r["added"] == ["monday"]
-    assert check_rewrite("Do not ship.", "Ship.")["negation_changed"]
+    assert not r["ok"] and set(r["missing"]) == {"3", "7 item", "friday"}
+    assert r["added"] == ["3 item", "monday"]
+    r = check_rewrite("Do not ship.", "Ship.")
+    assert r["negation_changed"] and r["needs_review"]
+
+
+@pytest.mark.parametrize("a,b", [
+    ("Pay $1,200 today.", "Pay \u20ac1,200 today."),
+    ("Fix it in 3 days.", "Fix it in 3 weeks."),
+    ("Close ticket ABC-417.", "Close ticket XYZ-417."),
+    ("Send two copies.", "Send three copies."),
+    ("You missed it twice.", "You missed it."),
+    ("Done by next week.", "Done by next month."),
+])
+def test_changed_facts_are_caught(a, b):
+    assert not check_rewrite(a, b)["ok"]
+
+
+@pytest.mark.parametrize("a,b", [
+    ("Send two copies in 3 days.", "Please send 2 copies in three days."),
+    ("You missed the deadline.", "The deadline was missed."),
+    ("Fix the 1 item by Friday.", "By Friday, please fix the 1 item."),
+])
+def test_harmless_rewording_is_ok(a, b):
+    r = check_rewrite(a, b)
+    assert r["ok"] and not r["needs_review"], r
+
+
+def test_dropped_name_needs_review():
+    r = check_rewrite("The form must be signed by Dana and Omar.", "The form must be signed by Dana.")
+    assert r["missing_names"] == ["Omar"] and r["needs_review"]
 
 
 def test_cli(tmp_path, capsys):

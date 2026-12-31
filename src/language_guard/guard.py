@@ -47,7 +47,10 @@ def _load(kind, name):
         if not file.is_file():
             raise ValueError(f"unknown {kind[:-1]}: {name!r}")
         raw = file.read_text(encoding="utf-8")
-    return yaml.safe_load(raw)
+    try:
+        return yaml.safe_load(raw)  # safe_load: a policy file can never run code
+    except yaml.YAMLError:
+        raise ValueError(f"{name}: not a valid policy or language file") from None
 
 
 def _check_policy(p):

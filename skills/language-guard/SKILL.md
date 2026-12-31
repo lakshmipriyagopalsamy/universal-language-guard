@@ -97,7 +97,9 @@ For WARN or BLOCK, offer a revision that:
 If nothing remains once the abuse is removed, say so. Do not invent a message.
 
 With the engine installed, `language-guard verify original.txt revised.txt` reports dropped or
-invented numbers, dates and links. It cannot confirm meaning, so also compare the two yourself.
+invented quantities, dates, links and identifiers, missing names, and changed negation. It cannot
+confirm meaning, so also compare the two yourself. If it says `needs_review`, tell the user what to
+check.
 
 ## 5. Report
 
