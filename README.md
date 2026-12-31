@@ -25,19 +25,21 @@ Then ask in plain words: "Check this email before I send it."
 
 ## Use it automatically
 
-There is no command to type and nothing to configure. The skill tells your assistant to use it
+There is no command to type and nothing to configure. The skill asks your assistant to use it
 whenever it drafts or edits something other people will read, and when you ask for a check. On its
 own drafts it works silently and speaks up only if something matters.
 
-### Optional: stricter checking
+**This is advisory, not guaranteed.** The assistant decides when to load a skill, so some messages
+may go unchecked, and nothing here can stop a message from being sent.
 
-The assistant decides when to load a skill, so it can miss one. If you want a stronger reminder, add
-this line to your standing instructions (`CLAUDE.md`, `AGENTS.md` or your tool's equivalent):
+### Optional: a stronger reminder
+
+To make checks more likely, add this line to your standing instructions (`CLAUDE.md`, `AGENTS.md` or your tool's equivalent):
 
 > Before giving me any email, message, comment or post, check it with the language-guard skill and
 > fix problems without changing my meaning.
 
-This is still an instruction to a model, not a guarantee. If every message must be checked, call
+This is still an instruction to a model. If every message must be checked, call
 the [Python engine](#use-the-engine) from your application, with a `judge` for context.
 
 ### ChatGPT, Gemini and other chat apps
@@ -47,52 +49,85 @@ If your app cannot install skills, copy everything below the `---` header in
 project. It then applies to the chats you start there. The steps that use the Python engine are
 optional and are skipped if it is not installed.
 
-The skill has only been tested with Claude. Results with other models may differ.
+This has not been tested. See [Compatibility](#compatibility).
+
+## Compatibility
+
+The skill is plain text in the common `SKILL.md` format. That makes it installable in many tools; it
+does not show that it works well in them. Only tested rows say "Tested".
+
+| Tool | Model | Install | Judgement quality |
+|---|---|---|---|
+| Claude Code | Claude Opus 5.6 | Tested, 2026-12-31 | Tested on 89 texts, see [Results](#results) |
+| Codex | | Not tested | Not tested |
+| Cursor | | Not tested | Not tested |
+| GitHub Copilot | | Not tested | Not tested |
+| ChatGPT or Gemini (pasted instructions) | | Not tested | Not tested |
+
+To add a row, run the five texts in [`examples/smoke_test.md`](examples/smoke_test.md) and open an
+issue with the tool, version, model and output.
 
 ### What it cannot do
 
 It does not see what you type directly into an email or chat app. It only checks text that you give
 to your assistant.
 
+## How it is different
+
+It is not a more accurate detector than a good AI model. In our test, one plain sentence of
+instruction found the same problems. What this project adds is what happens around that judgement:
+
+- **Named audience policies.** The same message can pass between friends and be flagged in a customer
+  reply, by written thresholds that you can edit.
+- **Criticism is protected by rule.** Complaints, refusals and quoted abuse are explicitly allowed.
+- **Rewrites are checked by code.** A changed amount, date, link or ticket number fails the check.
+- **Explained decisions.** Each finding has the phrase, category, severity, reason and an alternative.
+- **An offline engine** with no network calls, for the parts that can be done by fixed rules.
+
+Others do some of these. [How it compares](docs/COMPARISON.md) covers other skills, word filters,
+moderation models and plain instructions, including when to choose them instead.
+
 ## Results
 
-89 cases written after the rules were frozen (56 that should be flagged, 33 that should not), under
-the `professional` policy:
+89 short texts (56 that should be flagged, 33 that should not), `professional` policy:
 
-| System | Precision | Recall | False-positive rate |
-|---|---|---|---|
-| **Skill, no engine** (one run, Claude Opus 5.6) | 1.00 | 0.93 | 0.00 |
-| ULG engine alone | 0.83 | 0.18 | 0.06 |
-| better-profanity 0.7.0 | 0.67 | 0.18 | 0.15 |
-| badwords-py 3.0.0 | 0.73 | 0.14 | 0.09 |
-| profanex 1.0.0 | 0.78 | 0.12 | 0.06 |
-| glin-profanity 4.1.0 | 0.86 | 0.11 | 0.03 |
+| System | Problems caught | False alarms |
+|---|---|---|
+| Plain one-sentence instruction, Claude Opus 5.6 | 56 of 56 | 1 of 33 |
+| Skill, second run, Claude Opus 5.6 | 56 of 56 | 0 of 33 |
+| Skill, first run, Claude Opus 5.6 | 52 of 56 | 0 of 33 |
+| ULG engine alone | 10 of 56 | 2 of 33 |
+| better-profanity 0.7.0 | 10 of 56 | 5 of 33 |
+| badwords-py 3.0.0 | 8 of 56 | 3 of 33 |
+| profanex 1.0.0 | 7 of 56 | 2 of 33 |
+| glin-profanity 4.1.0 | 6 of 56 | 1 of 33 |
 
-The same results split by task, because profanity filters are only built for the first one:
+The engine and the word filters split by task, because word filters are only built for the first:
 
 | System | Profanity caught (12) | Abuse without swearing caught (44) |
 |---|---|---|
-| **Skill, no engine** | 9 | 43 |
 | ULG engine alone | 9 | 1 |
 | better-profanity | 8 | 2 |
 | badwords-py | 8 | 0 |
 | profanex | 7 | 0 |
 | glin-profanity | 6 | 0 |
 
-**Read these with care.**
+**These results do not show that the skill beats a plain instruction.** Please also note:
 
-- The cases and labels were written by an AI model and have not been reviewed by people. The skill
-  was judged by a model of the same family, which probably flatters it.
-- 89 cases is a small set, and one run does not show how much results vary.
-- The other tools are profanity filters. Use the split table to compare like with like: on
-  profanity alone the differences are too small, on 12 cases, to rank anyone.
-- On the 242 cases its rules were tuned on, the engine reaches 0.88 recall. That number says little
-  about new text, as the table shows.
-- The skill's severity scale and category rules were clarified after this run and have not been
-  re-scored.
+- **Correction, 2026-12-31.** The skill's own examples included sentences from this test set: three in
+  the first run, and five, in whole or part, in the second. An earlier README reported the first run
+  as 0.93 recall without saying so. Leaving out the three, it caught 49 of 53. The second run also
+  followed edits made after seeing the first run's misses. Those examples have been replaced, a
+  test now prevents this, and the current skill has not been re-scored.
+- The texts and labels were written by an AI model and not yet reviewed by people. The judge was a
+  model of the same family. [Human labelling](CONTRIBUTING.md) is the next step.
+- The set is small and mostly clear-cut, with one or two runs per system and one model.
+- Rewrite quality and the other three policies have not been measured.
+- On the 242 cases its rules were tuned on, the engine catches 88% of problems. On new text it
+  caught 18%.
 
-Reproduce the engine rows with `python benchmarks/run.py`. The skill's verdicts are in
-`benchmarks/skill_holdout_verdicts.jsonl`.
+Reproduce the engine and filter rows with `python benchmarks/run.py`. The model verdicts are in
+`benchmarks/skill_holdout_verdicts.jsonl` (first run) and `benchmarks/skill_vs_plain_verdicts.jsonl`.
 
 ## Use the engine
 
@@ -141,11 +176,12 @@ Unknown keys are rejected, so a typo cannot quietly weaken a policy.
 
 ## Limits
 
-- Only English is supported. Romanised Hindi and Tamil packs exist (`--lang en,hi_latn,ta_latn`)
-  but hold a few words each and have not been checked by fluent speakers.
+- **English is the only supported language.** The repository also contains two *experimental,
+  unvalidated* packs for romanised Hindi (`hi_latn`) and Tamil (`ta_latn`). They are off by default,
+  hold a few words each and have not been checked by fluent speakers. Do not rely on them.
 - The rewrite check catches changed quantities, currencies, dates, links and identifiers. It flags
-  missing names and changed negation for a person to review. It cannot confirm meaning, and it does
-  not check that requests survived.
+  missing names and changed negation for a person to review. It cannot confirm meaning. **It does not
+  detect a dropped or changed request**, such as "please call me" disappearing.
 - A PASS means nothing was found. It does not mean the text is safe.
 - The engine makes no network calls and stores nothing. The skill runs inside your assistant, so
   your assistant's own privacy terms apply.

@@ -130,3 +130,35 @@ def test_long_repetitive_input_is_fast():
     for s in ("a" + "s" * 50_000 + "x", "you are so " * 10_000, '"' * 20_000, "f.u." * 10_000):
         G.check(s)
     assert time.perf_counter() - t < 5
+
+
+@pytest.mark.parametrize("kind,original,revised,field", [
+    ("negation", "Do not refund the order.", "Refund the order.", "negation_changed"),
+    ("name", "Please copy Omar on the reply.", "Please copy me on the reply.", "missing_names"),
+    ("identifier", "See invoice INV-2041.", "See invoice INV-2014.", "missing"),
+    ("amount", "You owe $450.", "You owe $540.", "missing"),
+    ("date", "It is due on March 3.", "It is due on April 3.", "missing"),
+    ("link", "Read https://example.com/a first.", "Read https://example.com/b first.", "missing"),
+    ("address", "Write to help@example.com.", "Write to us.", "missing"),
+])
+def test_rewrite_check_by_kind(kind, original, revised, field):
+    r = check_rewrite(original, revised)
+    assert r[field] and r["needs_review"], (kind, r)
+
+
+@pytest.mark.xfail(strict=True, reason="Known limitation: dropped requests are not detected")
+def test_dropped_request_is_detected():
+    assert check_rewrite("The report is late. Please call me.", "The report is late.")["needs_review"]
+
+
+def test_skill_does_not_contain_holdout_sentences():
+    """Examples in the skill must not give away the test set."""
+    import pathlib, re
+    root = pathlib.Path(__file__).parent.parent
+    words = lambda t: re.findall(r"[a-z']+", t.lower())
+    skill = words((root / "skills/language-guard/SKILL.md").read_text(encoding="utf-8"))
+    seen = {tuple(skill[i:i + 4]) for i in range(len(skill))}
+    rows = [json.loads(x) for x in open(root / "benchmarks/dataset.jsonl", encoding="utf-8")]
+    for r in (r for r in rows if r["split"] == "holdout"):
+        w = words(r["text"])
+        assert not any(tuple(w[i:i + 4]) in seen for i in range(len(w) - 3)), r["text"]

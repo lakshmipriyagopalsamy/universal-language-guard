@@ -53,7 +53,9 @@ def check_rewrite(original, revised, guard=None):
     negation_changed the number of negations differs
     needs_review     a person should compare the two, even if ok is true
 
-    None of this proves that meaning, requests or tone are preserved.
+    Known limitation: requests are NOT checked. If the original asks the reader to do something
+    and the rewrite drops or changes that request, this function can still return ok=True and
+    needs_review=False. None of this proves that meaning or tone is preserved.
     """
     guard = guard or Guard()
     a, b = _facts(original), _facts(revised)

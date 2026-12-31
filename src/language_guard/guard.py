@@ -77,8 +77,8 @@ class Guard:
 
     policy: a built-in name (personal, professional, customer_support, public_content),
             a path to a YAML file, or a dict.
-    languages: language packs to load. Only "en" is validated; "hi_latn" and "ta_latn"
-               are small experimental packs.
+    languages: language packs to load. Only "en" is supported. "hi_latn" and "ta_latn"
+               are experimental, unvalidated packs; do not rely on them.
     judge: optional callable(text) -> list of {text, category, severity, reason, suggestion?}
            for what rules cannot see, such as veiled threats and sarcasm. Usually an LLM call.
            Its findings go through the same policy. Rule findings are never removed by it.

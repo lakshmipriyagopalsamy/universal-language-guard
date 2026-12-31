@@ -1,4 +1,4 @@
-# EXPERIMENTAL: romanised Hindi / Hinglish. Needs review by fluent speakers.
+# EXPERIMENTAL, UNVALIDATED, OFF BY DEFAULT: romanised Hindi / Hinglish. Needs review by fluent speakers.
 code: hi_latn
 words:
   - {terms: [chutiya, chutiye, madarchod, bhenchod, behenchod, bhosdike, gaandu], category: profanity, severity: 4, reason: Strong Hindi profanity.}

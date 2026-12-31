@@ -1,4 +1,4 @@
-# EXPERIMENTAL: romanised Tamil / Tanglish. Needs review by fluent speakers.
+# EXPERIMENTAL, UNVALIDATED, OFF BY DEFAULT: romanised Tamil / Tanglish. Needs review by fluent speakers.
 code: ta_latn
 words:
   - {terms: [thevdiya, thevidiya, punda, pundai], category: profanity, severity: 4, reason: Strong Tamil profanity.}

@@ -25,7 +25,7 @@ def main(argv=None):
     verify.add_argument("revised")
     for p in (check, verify):
         p.add_argument("--policy", default="professional", help="built-in name or path to a YAML file")
-        p.add_argument("--lang", default="en", help="comma-separated language packs")
+        p.add_argument("--lang", default="en", help="comma-separated language packs; only en is supported, hi_latn and ta_latn are experimental and unvalidated")
         p.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     try:

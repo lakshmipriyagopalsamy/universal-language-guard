@@ -48,14 +48,14 @@ Severity:
 - **4** severe: slurs, threats, urging self-harm.
 
 When categories overlap, ask what is attacked. A person's ability, character or worth is `insult`;
-contempt for their work, or a belittling manner, is `hostile_tone` ("your idiotic email").
-Measured criticism of someone's performance is neither ("this was a poor hire").
+contempt for their work, or a belittling manner, is `hostile_tone` ("this laughable spreadsheet").
+Measured criticism of someone's performance is neither ("she was not ready for this role").
 
 Easy to miss:
 
-- Veiled threats: "Accidents happen to people who talk too much."
-- Polite-sounding put-downs: "Congratulations on doing the bare minimum."
-- Stereotypes with no slur: "She only got the job because she's a woman."
+- Veiled threats: "Be careful who you cross. People get hurt."
+- Polite-sounding put-downs: "Well done, you found the attachment button at last."
+- Stereotypes with no slur: "Nobody over 50 can keep up with this work."
 
 Do not flag:
 
