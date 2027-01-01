@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The skill is stricter about hidden instructions in reviewed text, and uses a custom policy file only
+  when the user has chosen it. `SECURITY.md` explains the remaining risk.
+
 ## 1.0.1 (2026-12-31)
 
 Same skill and engine as 1.0.0.
